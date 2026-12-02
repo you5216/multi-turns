@@ -1,0 +1,257 @@
+{
+  "conditions": {
+    "closed_loop": {
+      "overall": {
+        "count": 2,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "macro_f1_labels": [
+          "afraid"
+        ],
+        "invalid_output_rate": 0.0,
+        "per_class": {
+          "afraid": {
+            "support": 2,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "angry": {
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "annoyed": {
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "anticipating": {
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "anxious": {
+            "support": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "confusion_matrix": {
+          "afraid": {
+            "afraid": 0,
+            "angry": 0,
+            "annoyed": 0,
+            "anticipating": 0,
+            "anxious": 2,
+            "invalid": 0
+          },
+          "angry": {
+            "afraid": 0,
+            "angry": 0,
+            "annoyed": 0,
+            "anticipating": 0,
+            "anxious": 0,
+            "invalid": 0
+          },
+          "annoyed": {
+            "afraid": 0,
+            "angry": 0,
+            "annoyed": 0,
+            "anticipating": 0,
+            "anxious": 0,
+            "invalid": 0
+          },
+          "anticipating": {
+            "afraid": 0,
+            "angry": 0,
+            "annoyed": 0,
+            "anticipating": 0,
+            "anxious": 0,
+            "invalid": 0
+          },
+          "anxious": {
+            "afraid": 0,
+            "angry": 0,
+            "annoyed": 0,
+            "anticipating": 0,
+            "anxious": 0,
+            "invalid": 0
+          }
+        }
+      },
+      "by_simulation_rounds": {
+        "2": {
+          "count": 1,
+          "accuracy": 0.0,
+          "macro_f1": 0.0,
+          "macro_f1_labels": [
+            "afraid"
+          ],
+          "invalid_output_rate": 0.0,
+          "per_class": {
+            "afraid": {
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "angry": {
+              "support": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "annoyed": {
+              "support": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "anticipating": {
+              "support": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "anxious": {
+              "support": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          },
+          "confusion_matrix": {
+            "afraid": {
+              "afraid": 0,
+              "angry": 0,
+              "annoyed": 0,
+              "anticipating": 0,
+              "anxious": 1,
+              "invalid": 0
+            },
+            "angry": {
+              "afraid": 0,
+              "angry": 0,
+              "annoyed": 0,
+              "anticipating": 0,
+              "anxious": 0,
+              "invalid": 0
+            },
+            "annoyed": {
+              "afraid": 0,
+              "angry": 0,
+              "annoyed": 0,
+              "anticipating": 0,
+              "anxious": 0,
+              "invalid": 0
+            },
+            "anticipating": {
+              "afraid": 0,
+              "angry": 0,
+              "annoyed": 0,
+              "anticipating": 0,
+              "anxious": 0,
+              "invalid": 0
+            },
+            "anxious": {
+              "afraid": 0,
+              "angry": 0,
+              "annoyed": 0,
+              "anticipating": 0,
+              "anxious": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "3": {
+          "count": 1,
+          "accuracy": 0.0,
+          "macro_f1": 0.0,
+          "macro_f1_labels": [
+            "afraid"
+          ],
+          "invalid_output_rate": 0.0,
+          "per_class": {
+            "afraid": {
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "angry": {
+              "support": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "annoyed": {
+              "support": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "anticipating": {
+              "support": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "anxious": {
+              "support": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          },
+          "confusion_matrix": {
+            "afraid": {
+              "afraid": 0,
+              "angry": 0,
+              "annoyed": 0,
+              "anticipating": 0,
+              "anxious": 1,
+              "invalid": 0
+            },
+            "angry": {
+              "afraid": 0,
+              "angry": 0,
+              "annoyed": 0,
+              "anticipating": 0,
+              "anxious": 0,
+              "invalid": 0
+            },
+            "annoyed": {
+              "afraid": 0,
+              "angry": 0,
+              "annoyed": 0,
+              "anticipating": 0,
+              "anxious": 0,
+              "invalid": 0
+            },
+            "anticipating": {
+              "afraid": 0,
+              "angry": 0,
+              "annoyed": 0,
+              "anticipating": 0,
+              "anxious": 0,
+              "invalid": 0
+            },
+            "anxious": {
+              "afraid": 0,
+              "angry": 0,
+              "annoyed": 0,
+              "anticipating": 0,
+              "anxious": 0,
+              "invalid": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}

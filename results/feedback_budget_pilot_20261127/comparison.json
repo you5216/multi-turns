@@ -1,0 +1,55 @@
+{
+  "samples": 8,
+  "sample_ids": [
+    "hit:10044_conv:20088",
+    "hit:10372_conv:20745",
+    "hit:10434_conv:20869",
+    "hit:10559_conv:21119",
+    "hit:10633_conv:21267",
+    "hit:10915_conv:21831",
+    "hit:10974_conv:21948",
+    "hit:11164_conv:22329"
+  ],
+  "signal_threshold": 1.0,
+  "eta_schedules": {
+    "fixed": [
+      34000.0,
+      34000.0,
+      34000.0
+    ],
+    "high_then_low": [
+      34000.0,
+      40000.0,
+      28000.0
+    ],
+    "low_then_high": [
+      34000.0,
+      28000.0,
+      40000.0
+    ]
+  },
+  "scores": {
+    "fixed": {
+      "count": 8,
+      "correct": 4,
+      "accuracy": 0.5
+    },
+    "static_front": {
+      "count": 8,
+      "correct": 4,
+      "accuracy": 0.5
+    },
+    "feedback": {
+      "count": 8,
+      "correct": 4,
+      "accuracy": 0.5
+    },
+    "shuffled": {
+      "count": 8,
+      "correct": 4,
+      "accuracy": 0.5
+    }
+  },
+  "protocol": "fixed clean user trajectory; assistant LoRA and HiddenEcho in all four variants; first turn noisy response differs only for signal measurement",
+  "privacy_warning": "Equal sums of eta are only a matched parameter schedule; the present embedding mechanism has no validated composed epsilon guarantee."
+}

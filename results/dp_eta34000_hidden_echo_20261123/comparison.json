@@ -1,0 +1,28 @@
+{
+  "sample_count": 100,
+  "split": "/home/likunhao/likunhao52shared/zhx_multi_turns/dataset/EmpatheticDialogues_prepared/valid/emp_valid.json",
+  "base_model": "/home/likunhao/likunhao52shared/llms/Qwen3-4B",
+  "lora_adapter": "/home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/model/checkpoint/checkpoint-epoch-02",
+  "simulator_uses_lora": false,
+  "hidden_echo_checkpoint": "/home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/model/checkpoint/hidden_echo_eta34000_20261123/checkpoint-epoch-01",
+  "dp": {
+    "mechanism": "d-chi embedding perturbation",
+    "eta": 34000.0,
+    "max_embedding_norm": 0.974,
+    "scope": "each user utterance; final classification instruction excluded"
+  },
+  "experiments": {
+    "dp": {
+      "count": 100,
+      "accuracy": 0.25,
+      "macro_f1": 0.20088317032761477,
+      "invalid_output_rate": 0.0
+    },
+    "dp_hidden_echo": {
+      "count": 100,
+      "accuracy": 0.4,
+      "macro_f1": 0.3564452371641914,
+      "invalid_output_rate": 0.01
+    }
+  }
+}

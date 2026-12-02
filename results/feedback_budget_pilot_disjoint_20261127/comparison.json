@@ -1,0 +1,76 @@
+{
+  "samples": 8,
+  "sample_ids": [
+    "hit:11186_conv:22372",
+    "hit:11373_conv:22747",
+    "hit:12098_conv:24196",
+    "hit:1767_conv:3535",
+    "hit:235_conv:470",
+    "hit:2428_conv:4857",
+    "hit:3118_conv:6237",
+    "hit:3583_conv:7167"
+  ],
+  "calibration_sample_ids": [
+    "hit:10044_conv:20088",
+    "hit:10372_conv:20745",
+    "hit:10434_conv:20869",
+    "hit:10559_conv:21119",
+    "hit:10633_conv:21267",
+    "hit:10915_conv:21831",
+    "hit:10974_conv:21948",
+    "hit:11164_conv:22329"
+  ],
+  "signal_threshold": 0.11509963210361698,
+  "signal_definition": "mean relative HiddenEcho hidden-state correction magnitude during first assistant reply generation",
+  "signals": {
+    "hit:11186_conv:22372": 0.12200938537716866,
+    "hit:11373_conv:22747": 0.13097816529787248,
+    "hit:12098_conv:24196": 0.1279613395669946,
+    "hit:1767_conv:3535": 0.11514982325887238,
+    "hit:235_conv:470": 0.10488255948035254,
+    "hit:2428_conv:4857": 0.11324910227968185,
+    "hit:3118_conv:6237": 0.10050834018599104,
+    "hit:3583_conv:7167": 0.12031625780380434
+  },
+  "eta_schedules": {
+    "fixed": [
+      34000.0,
+      34000.0,
+      34000.0
+    ],
+    "high_then_low": [
+      34000.0,
+      40000.0,
+      28000.0
+    ],
+    "low_then_high": [
+      34000.0,
+      28000.0,
+      40000.0
+    ]
+  },
+  "scores": {
+    "fixed": {
+      "count": 8,
+      "correct": 2,
+      "accuracy": 0.25
+    },
+    "static_front": {
+      "count": 8,
+      "correct": 3,
+      "accuracy": 0.375
+    },
+    "feedback": {
+      "count": 8,
+      "correct": 2,
+      "accuracy": 0.25
+    },
+    "shuffled": {
+      "count": 8,
+      "correct": 3,
+      "accuracy": 0.375
+    }
+  },
+  "protocol": "fixed clean user trajectory; assistant LoRA and HiddenEcho in all four variants; feedback schedules use the first reply's correction signal, with matched initial generation and shuffled-signal control",
+  "privacy_warning": "Equal sums of eta are only a matched parameter schedule; the present embedding mechanism has no validated composed epsilon guarantee."
+}

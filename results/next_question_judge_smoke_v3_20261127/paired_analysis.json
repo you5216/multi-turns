@@ -1,0 +1,95 @@
+{
+  "judgments": 3,
+  "dialogues": 1,
+  "score_distributions": {
+    "clean": {
+      "5": 1
+    },
+    "dp": {
+      "3": 1
+    },
+    "dp_hidden_echo": {
+      "3": 1
+    }
+  },
+  "assistant_issues": {
+    "clean": {
+      "none": 1
+    },
+    "dp": {
+      "unresponsive": 1
+    },
+    "dp_hidden_echo": {
+      "none": 1
+    }
+  },
+  "next_message_effects": {
+    "clean": {
+      "appropriate_repair": 1
+    },
+    "dp": {
+      "generic_or_repetitive": 1
+    },
+    "dp_hidden_echo": {
+      "appropriate_continuation": 1
+    }
+  },
+  "audit_flags": {
+    "clean": {},
+    "dp": {
+      "reply_claims_not_to_understand": 1
+    },
+    "dp_hidden_echo": {
+      "ordinary_reply_is_emotion_label": 1,
+      "judge_missed_possible_assistant_issue": 1
+    }
+  },
+  "pairs": {
+    "dp_minus_clean": {
+      "paired_transitions": 1,
+      "paired_dialogues": 1,
+      "better_equal_worse": {
+        "worse": 1
+      },
+      "score_differences": {
+        "-2": 1
+      },
+      "mean_difference_descriptive_only": -2.0,
+      "dialogue_bootstrap_mean_difference_95ci": [
+        -2.0,
+        -2.0
+      ]
+    },
+    "dp_hidden_echo_minus_clean": {
+      "paired_transitions": 1,
+      "paired_dialogues": 1,
+      "better_equal_worse": {
+        "worse": 1
+      },
+      "score_differences": {
+        "-2": 1
+      },
+      "mean_difference_descriptive_only": -2.0,
+      "dialogue_bootstrap_mean_difference_95ci": [
+        -2.0,
+        -2.0
+      ]
+    },
+    "dp_hidden_echo_minus_dp": {
+      "paired_transitions": 1,
+      "paired_dialogues": 1,
+      "better_equal_worse": {
+        "equal": 1
+      },
+      "score_differences": {
+        "0": 1
+      },
+      "mean_difference_descriptive_only": 0.0,
+      "dialogue_bootstrap_mean_difference_95ci": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "caveat": "These are base-Qwen judge ratings of existing closed-loop trajectories. They are descriptive, not causal, and the assistant-issue field missed clear failures in smoke testing."
+}

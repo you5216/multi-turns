@@ -1,0 +1,128 @@
+{
+  "samples": 134,
+  "calibration_samples": 0,
+  "by_rounds": {
+    "4": 40,
+    "3": 94
+  },
+  "round_strata": {
+    "3": {
+      "count": 94,
+      "accuracies": {
+        "fixed": 0.3617021276595745,
+        "static_front": 0.3829787234042553,
+        "feedback": 0.3723404255319149,
+        "shuffled": 0.3829787234042553
+      }
+    },
+    "4": {
+      "count": 40,
+      "accuracies": {
+        "fixed": 0.4,
+        "static_front": 0.4,
+        "feedback": 0.375,
+        "shuffled": 0.4
+      }
+    }
+  },
+  "signal_threshold": 0.11631423910148442,
+  "high_signal": {
+    "count": 69,
+    "accuracies": {
+      "fixed": 0.34782608695652173,
+      "static_front": 0.3188405797101449,
+      "feedback": 0.3188405797101449,
+      "shuffled": 0.3188405797101449
+    }
+  },
+  "low_signal": {
+    "count": 65,
+    "accuracies": {
+      "fixed": 0.4,
+      "static_front": 0.46153846153846156,
+      "feedback": 0.4307692307692308,
+      "shuffled": 0.46153846153846156
+    }
+  },
+  "accuracy": {
+    "fixed": 0.373134328358209,
+    "static_front": 0.3880597014925373,
+    "feedback": 0.373134328358209,
+    "shuffled": 0.3880597014925373
+  },
+  "invalid_output_count": {
+    "fixed": 9,
+    "static_front": 3,
+    "feedback": 6,
+    "shuffled": 4
+  },
+  "feedback_vs_shuffled_schedule_changed": 72,
+  "feedback_vs_fixed_prediction_changed": 23,
+  "paired_contrasts": [
+    {
+      "comparison": "fixed_to_static_front",
+      "count": 134,
+      "a_accuracy": 0.373134328358209,
+      "b_accuracy": 0.3880597014925373,
+      "accuracy_delta_b_minus_a": 0.014925373134328358,
+      "paired_bootstrap_95_ci": [
+        -0.022388059701492536,
+        0.05970149253731343
+      ],
+      "a_correct_b_wrong": 3,
+      "a_wrong_b_correct": 5,
+      "both_correct": 47,
+      "both_wrong": 79,
+      "mcnemar_exact_two_sided_p": 0.7265625
+    },
+    {
+      "comparison": "fixed_to_feedback",
+      "count": 134,
+      "a_accuracy": 0.373134328358209,
+      "b_accuracy": 0.373134328358209,
+      "accuracy_delta_b_minus_a": 0.0,
+      "paired_bootstrap_95_ci": [
+        -0.04477611940298507,
+        0.04477611940298507
+      ],
+      "a_correct_b_wrong": 4,
+      "a_wrong_b_correct": 4,
+      "both_correct": 46,
+      "both_wrong": 80,
+      "mcnemar_exact_two_sided_p": 1.0
+    },
+    {
+      "comparison": "static_front_to_feedback",
+      "count": 134,
+      "a_accuracy": 0.3880597014925373,
+      "b_accuracy": 0.373134328358209,
+      "accuracy_delta_b_minus_a": -0.014925373134328358,
+      "paired_bootstrap_95_ci": [
+        -0.05223880597014925,
+        0.022388059701492536
+      ],
+      "a_correct_b_wrong": 4,
+      "a_wrong_b_correct": 2,
+      "both_correct": 48,
+      "both_wrong": 80,
+      "mcnemar_exact_two_sided_p": 0.6875
+    },
+    {
+      "comparison": "shuffled_to_feedback",
+      "count": 134,
+      "a_accuracy": 0.3880597014925373,
+      "b_accuracy": 0.373134328358209,
+      "accuracy_delta_b_minus_a": -0.014925373134328358,
+      "paired_bootstrap_95_ci": [
+        -0.04477611940298507,
+        0.014925373134328358
+      ],
+      "a_correct_b_wrong": 3,
+      "a_wrong_b_correct": 1,
+      "both_correct": 49,
+      "both_wrong": 81,
+      "mcnemar_exact_two_sided_p": 0.625
+    }
+  ],
+  "interpretation_note": "Classification accuracy alone cannot establish privacy, and reply-correction magnitude is not validated as a predictive signal. Interpret paired intervals within this evaluation cohort."
+}

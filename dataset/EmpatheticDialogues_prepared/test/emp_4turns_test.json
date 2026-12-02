@@ -1,0 +1,2162 @@
+[
+  {
+    "id": "hit:403_conv:806",
+    "scenario": "I am grateful for my parents who helped me along the way when buying my first house. They helped with some groceries and with understanding my loan papers etcc.",
+    "emotion_label": "grateful",
+    "speaker_a_idx": "0",
+    "speaker_b_idx": "108",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "0",
+          "text": "When I bought my first house I put down 20% of the loan_comma_ which made me broke quick. My monthly paycheck helped me with bills but my parents bought me groceries for a month until I got on my feet. SO grateful for them"
+        },
+        "speaker_b": {
+          "speaker_idx": "108",
+          "text": "I would be too! You did what you had to do!"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "0",
+          "text": "Yes_comma_ I am always better off with them as my parents_comma_ they want to see us succeed"
+        },
+        "speaker_b": {
+          "speaker_idx": "108",
+          "text": "Do you find the home buying experience worth it?"
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "0",
+          "text": "Yes_comma_ it was well worth it! I love being independant. teaches you a lot."
+        },
+        "speaker_b": {
+          "speaker_idx": "108",
+          "text": "How long do you plan on staying in that house?"
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "0",
+          "text": "Maybe 5 more years then I am ready for something bigger. Probably when I get married"
+        },
+        "speaker_b": {
+          "speaker_idx": "108",
+          "text": "Well that's awesome! I'm happy for you!"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:432_conv:864",
+    "scenario": "A friend let me know the morning of Christmas of 2007 that my best friend had fallen off of a roof and died.",
+    "emotion_label": "devastated",
+    "speaker_a_idx": "140",
+    "speaker_b_idx": "154",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "140",
+          "text": "The hardest time in my life was when my best friend died on Christmas of 2007."
+        },
+        "speaker_b": {
+          "speaker_idx": "154",
+          "text": "Wow. I'm so sorry to hear that. That would be incredibly hard. What happened?"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "140",
+          "text": "She fell off of a roof. She fell asleep and when she got up_comma_ she slipped."
+        },
+        "speaker_b": {
+          "speaker_idx": "154",
+          "text": "That's horrible. I'm really sorry about your friend. "
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "140",
+          "text": "It has been a long time so I have come to cope with it_comma_ but sometimes it's still hard. I named my daughter after her. Her name is Roxie."
+        },
+        "speaker_b": {
+          "speaker_idx": "154",
+          "text": "That's a beautiful name! It's cool you honored your friend in that way. "
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "140",
+          "text": "It really helped me heal when I was able to do that."
+        },
+        "speaker_b": {
+          "speaker_idx": "154",
+          "text": "I can't even imagine. I've never lost anyone super close to me yet..."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:500_conv:1000",
+    "scenario": "My boyfriend of five years and I broke up. I don't know what to do with my life.",
+    "emotion_label": "lonely",
+    "speaker_a_idx": "169",
+    "speaker_b_idx": "152",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "169",
+          "text": "My boyfriend of five years and I broke up. I don't know what to do with my life."
+        },
+        "speaker_b": {
+          "speaker_idx": "152",
+          "text": "I am so sorry to hear that. Is there any chance you might be able to reconcile???"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "169",
+          "text": "I don't think so. He wants to join the military since his dad has passed away and I'm not sure if that's the lifestyle I want."
+        },
+        "speaker_b": {
+          "speaker_idx": "152",
+          "text": "Oh that's too bad. ): I don't want to overstep but I always like to encourage people to hold on to their love for each other no matter what trials come up. "
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "169",
+          "text": "I think we're going to try long distance while I finish up school (3 more years). But it's just scary thinking of it all."
+        },
+        "speaker_b": {
+          "speaker_idx": "152",
+          "text": "I think that's good! If you are meant to be together you'll feel it and it will work out I think_comma_ if you just keep your conviction and stick with it. Good luck with it! "
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "169",
+          "text": "We have dogs and chameleons together_comma_ so it's like we're already a little family haha"
+        },
+        "speaker_b": {
+          "speaker_idx": "152",
+          "text": "Aw_comma_ that's sweet! I really am hoping y'all make it through this together. (:"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:523_conv:1046",
+    "scenario": "I watch so many scary movies that I haven't been able to sleep alone in years due to fear. ",
+    "emotion_label": "afraid",
+    "speaker_a_idx": "169",
+    "speaker_b_idx": "180",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "169",
+          "text": "I watch so many scary movies that I haven't been able to sleep alone in years due to fear. "
+        },
+        "speaker_b": {
+          "speaker_idx": "180",
+          "text": "That is such a bummer. Why did you keep watching them?"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "169",
+          "text": "I honestly don't know. I've always been fascinated with them since being a little girl and that fascination has never gone away."
+        },
+        "speaker_b": {
+          "speaker_idx": "180",
+          "text": "I understand being fascinated by them they can be very intriguing. Maybe you should stop watching as many though. "
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "169",
+          "text": "I've been telling myself that for years_comma_ I just have no self control. What are your favorite kinds of movies?"
+        },
+        "speaker_b": {
+          "speaker_idx": "180",
+          "text": "I like scary movies as well so I know how addicting they can be."
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "169",
+          "text": "What is your favorite scary movie at the moment?"
+        },
+        "speaker_b": {
+          "speaker_idx": "180",
+          "text": "It is actually \"Scream.\" "
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:1875_conv:3750",
+    "scenario": "For the good things and those that are not so good_comma_ I must give thanks ... the good ones make me feel good_comma_ the others make me grow",
+    "emotion_label": "grateful",
+    "speaker_a_idx": "264",
+    "speaker_b_idx": "345",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "264",
+          "text": "Hello ... I give thanks for the good things and the things that do not_comma_ the good things make me feel good and the satisfaction and the bad things are internal growth"
+        },
+        "speaker_b": {
+          "speaker_idx": "345",
+          "text": "that is a very optimistic way to look at life . i should actually look at life that way too instead of getting overwhelmed when things do not go my way"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "264",
+          "text": "For me it was a hard learning ... but after many blows ... I assimilated it"
+        },
+        "speaker_b": {
+          "speaker_idx": "345",
+          "text": "how long have you looked at life this way? is it sustainable ?"
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "264",
+          "text": "for a year ... you assimilate it when you realize that you are responsible ... neither the people nor the circumstances are responsible"
+        },
+        "speaker_b": {
+          "speaker_idx": "345",
+          "text": "this is completely true. it involves totally re conditioning the mind ."
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "264",
+          "text": "condition the mind and spirit"
+        },
+        "speaker_b": {
+          "speaker_idx": "345",
+          "text": "i would totally attempt it "
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:2042_conv:4085",
+    "scenario": "I'm looking forward to my niece arriving from Washington. I haven't seen her in 2 years.",
+    "emotion_label": "anticipating",
+    "speaker_a_idx": "211",
+    "speaker_b_idx": "291",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "211",
+          "text": "I'm looking forward to my niece arriving from Washington. I haven't seen her in 2 years!"
+        },
+        "speaker_b": {
+          "speaker_idx": "291",
+          "text": "Do you have some big plans for the visit?"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "211",
+          "text": "Probably not_comma_ because she is 6 months pregnant. Her husband is in the military and is away_comma_ so she will be here when she has her baby. "
+        },
+        "speaker_b": {
+          "speaker_idx": "291",
+          "text": "Uh oh_comma_ have you ever delivered a baby before?"
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "211",
+          "text": "Oh no! And I don't plan on it! I'll leave that to the doctors! "
+        },
+        "speaker_b": {
+          "speaker_idx": "291",
+          "text": "Oh right_comma_ I am a doctor."
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "211",
+          "text": "Oh cool! What kind of doctor?"
+        },
+        "speaker_b": {
+          "speaker_idx": "291",
+          "text": "I am a baby delivering doctor!"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:2586_conv:5172",
+    "scenario": "I never liked milk. I always had skim milk growing up. Then I decided that maybe whole milk would be better_comma_ but I didn't like that either. But now that I've had 2% milk_comma_ I can enjoy it.",
+    "emotion_label": "content",
+    "speaker_a_idx": "392",
+    "speaker_b_idx": "132",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "392",
+          "text": "I never liked milk growing up_comma_ because my family drank skim. "
+        },
+        "speaker_b": {
+          "speaker_idx": "132",
+          "text": "Do you like it now?"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "392",
+          "text": "Well_comma_ first I tried whole milk_comma_ and that was gross. But I just tried 2% milk_comma_ and I like it!"
+        },
+        "speaker_b": {
+          "speaker_idx": "132",
+          "text": "I like 2% as well.  It's perfect for cereal and chocolate milk!"
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "392",
+          "text": "I agree! I'm so happy I can enjoy it now."
+        },
+        "speaker_b": {
+          "speaker_idx": "132",
+          "text": "Have you tried 1%?"
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "392",
+          "text": "No_comma_ but I am satisfied with my choice. "
+        },
+        "speaker_b": {
+          "speaker_idx": "132",
+          "text": "That's great.  2% is much more healthful than whole milk."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:2833_conv:5666",
+    "scenario": "Once my husband surprised me on my anniversary with a really pretty necklace and a trip to a Bed and Breakfast.   I was so suprised b/c he usually only takes me to dinner for our anniversary.",
+    "emotion_label": "surprised",
+    "speaker_a_idx": "103",
+    "speaker_b_idx": "260",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "103",
+          "text": "One time my husband surprised me on our anniversary with a really pretty necklace and a trip to a Bed and Breakfast!"
+        },
+        "speaker_b": {
+          "speaker_idx": "260",
+          "text": "That's really nice of him! How long have you been married?"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "103",
+          "text": "We have been married for 14 years.  Another reason it was so surprising was b/c he usually just takes me to dinner!"
+        },
+        "speaker_b": {
+          "speaker_idx": "260",
+          "text": "Well you made the right choice in man to marry lol. What kind of necklace?"
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "103",
+          "text": "It was one of those keys to your heart type.  Do you know what I mean?"
+        },
+        "speaker_b": {
+          "speaker_idx": "260",
+          "text": "That either sounds like a locket_comma_ or a heart shaped key. Am I close at all?"
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "103",
+          "text": "Yes the ones from Kay Jewelers that is a key with the heart at the top"
+        },
+        "speaker_b": {
+          "speaker_idx": "260",
+          "text": "Cool I think I saw a commercial for that actually."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:2975_conv:5950",
+    "scenario": "My upstairs neighbor gets up at 3am for work. Instead of preparing the night before she does everything in the am. I am so tired of being woken up!",
+    "emotion_label": "angry",
+    "speaker_a_idx": "343",
+    "speaker_b_idx": "27",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "If my upstairs neighbor wakes me at 3am again I think I'll explode! I get that she has to go to work_comma_ but why not get organized the night before for goodness sake?!"
+        },
+        "speaker_b": {
+          "speaker_idx": "27",
+          "text": "I know the feeling."
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "You too_comma_ huh? How do you nicely ask someone to shut up? Yelling at that time of day just wouldn't be right."
+        },
+        "speaker_b": {
+          "speaker_idx": "27",
+          "text": "Leave a note on their door. and at the end put \"thanks in advance\" lol"
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "Nice idea_comma_ but I don't think subtlety is their strong point - they'd be liable to make even more noise_comma_ lol."
+        },
+        "speaker_b": {
+          "speaker_idx": "27",
+          "text": "Well_comma_ you can at least try. "
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "I guess I could. Or I could just move. Still mad though!"
+        },
+        "speaker_b": {
+          "speaker_idx": "27",
+          "text": "You could get earplugs lol"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:3042_conv:6085",
+    "scenario": "I have an appointment soon with my orthopedic surgeon_comma_ when he's going to tell me whether or not he can operate on my hip. I so want everything to go well_comma_ but am worried he'll say no_comma_ can't do it!",
+    "emotion_label": "apprehensive",
+    "speaker_a_idx": "343",
+    "speaker_b_idx": "296",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "I'm seeing my orthopedic surgeon soon and he'll tell me if he can operate on my hip. I so hope he says yes_comma_ but the suspense is killing me!"
+        },
+        "speaker_b": {
+          "speaker_idx": "296",
+          "text": "Oh man! What happened to your hip?"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "I fell and fractured it two years ago. My then surgeon botched the operation and I have to use a walker to get around. If this new guy can do something I could walk properly again!"
+        },
+        "speaker_b": {
+          "speaker_idx": "296",
+          "text": "Oh my god..I had doctors really mess me up too. I am in a lawsuit. Have you thought about contacting an attorney?"
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "From what I've read_comma_ unless it's a class-action lawsuit my chances are practically nil. The surgeon'll just lawyer up. What happened to you?"
+        },
+        "speaker_b": {
+          "speaker_idx": "296",
+          "text": "If it's medical malpractice actually you can get a good amount. Mine is still in talks_comma_ it's only been 6 months. Medical malpractice lawyers usually take you on for free if they like your case :) You can always try and you won't be charged if you don't win. It's pretty painless..people killed my child and almost me.."
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "Oh dear lord. How unbearably dreadful! I hope that your lawyer takes that creep to the cleaners. Won't bring your baby back but will hopefully ensure he doesn't do it to someone else."
+        },
+        "speaker_b": {
+          "speaker_idx": "296",
+          "text": "Thank you! I hear you..I didn't want to do it at first...but it's worth it for her..It's a few people I am suing.including midwives. If it prevents another childs death then its worth it! You should really look in too it_comma_ botched surgery and nerve pain can be horrible! I hope you get better!"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:3097_conv:6195",
+    "scenario": "Watching Disney movies makes me remember all the good times I spent when I was little at my friend's house",
+    "emotion_label": "nostalgic",
+    "speaker_a_idx": "437",
+    "speaker_b_idx": "53",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "437",
+          "text": "I don't watch a lot of kids movies these days_comma_ but they always bring back fond memories"
+        },
+        "speaker_b": {
+          "speaker_idx": "53",
+          "text": "Same. What are your favorites?"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "437",
+          "text": "I've seen the movie Trolls probably 100 times_comma_ that and Harry Potter!"
+        },
+        "speaker_b": {
+          "speaker_idx": "53",
+          "text": "That's funny. I've also seen Trolls about 100 times. My daughter is now sick of it!"
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "437",
+          "text": "Yeah_comma_ sometimes there's more to those movies than you think_comma_ like they actually considered how adults would react"
+        },
+        "speaker_b": {
+          "speaker_idx": "53",
+          "text": "I've noticed a lot of the newer kids movies have adult jokes in them."
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "437",
+          "text": "Yeah_comma_ maybe kids are just getting smarter with the internet and everything"
+        },
+        "speaker_b": {
+          "speaker_idx": "53",
+          "text": "Yeah maybe that... they are also lazier."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:3099_conv:6198",
+    "scenario": "I felt that the future looked bright after I found my first job",
+    "emotion_label": "hopeful",
+    "speaker_a_idx": "437",
+    "speaker_b_idx": "53",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "437",
+          "text": "Getting my first job felt like I had a lot more freedom with my life"
+        },
+        "speaker_b": {
+          "speaker_idx": "53",
+          "text": "Yeah I get that. Where did you work?"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "437",
+          "text": "Dairy Queen_comma_ it was the only restaurant in my town"
+        },
+        "speaker_b": {
+          "speaker_idx": "53",
+          "text": "Oh yum. Not a terrible place to work!"
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "437",
+          "text": "True_comma_ most of my friends worked there too so it wasn't too boring."
+        },
+        "speaker_b": {
+          "speaker_idx": "53",
+          "text": "Yes _comma_ work is better with friends."
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "437",
+          "text": "Yeah_comma_ so there wasn't too much of a pressure to work really hard_comma_ it wasn't too busy either"
+        },
+        "speaker_b": {
+          "speaker_idx": "53",
+          "text": "Really? I'm surprised the only restaurant in town wasn't busy."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:3108_conv:6217",
+    "scenario": "I found out that I was one of the top performers in the Mid-South district for my job!  I knew I could do it!",
+    "emotion_label": "confident",
+    "speaker_a_idx": "90",
+    "speaker_b_idx": "27",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "90",
+          "text": "I found out yesterday at work that I'm one of the top performers for my district!  I figured I was doing good_comma_ I didn't know I was doing *that* well!"
+        },
+        "speaker_b": {
+          "speaker_idx": "27",
+          "text": "That's great."
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "90",
+          "text": "Usually at the end of the day it's never anything nice when my supervisor wants to talk to me but she broke the news and I was surprised!  Been walking on sunshine all weekend!"
+        },
+        "speaker_b": {
+          "speaker_idx": "27",
+          "text": "Congrats. I want a promotion at my job."
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "90",
+          "text": "How long have you been there?"
+        },
+        "speaker_b": {
+          "speaker_idx": "27",
+          "text": "three years."
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "90",
+          "text": "I'm sure you've done some good work - would it be hard to talk to someone and make your case?"
+        },
+        "speaker_b": {
+          "speaker_idx": "27",
+          "text": "I think I'm just going to move on."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:3126_conv:6253",
+    "scenario": "I forgot to get my son a bag of chips from the dollar store when I went out today - especially since I told him I'd pick up some on my way home.",
+    "emotion_label": "guilty",
+    "speaker_a_idx": "90",
+    "speaker_b_idx": "27",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "90",
+          "text": "So I forgot to get my son a bag of chips from the store today."
+        },
+        "speaker_b": {
+          "speaker_idx": "27",
+          "text": "Was he upset?"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "90",
+          "text": "He kinda gave me the \"Mom_comma_ really?\" look but I told him that we'd ride to the store in the morning b/c I looked around the kitchen and realized there was other stuff I forgot.  *chuckle*"
+        },
+        "speaker_b": {
+          "speaker_idx": "27",
+          "text": "I hate when that happens. "
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "90",
+          "text": "I do_comma_ too.  I tend to get 'mom brain' at the worst times!  I'll be happy when he is old enough to get his own chips [he's 10 now]."
+        },
+        "speaker_b": {
+          "speaker_idx": "27",
+          "text": "I hate ggrocery shopping period. Too many decisions"
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "90",
+          "text": "It's easier with a list but still_comma_ you always remember the one thing off of the list and then it turns into TEN things off of the list.  XD"
+        },
+        "speaker_b": {
+          "speaker_idx": "27",
+          "text": "You are so right."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:3817_conv:7635",
+    "scenario": "When my mom had breast cancer a few years ago. I wanted to do everything I could to be there for her. ",
+    "emotion_label": "caring",
+    "speaker_a_idx": "387",
+    "speaker_b_idx": "475",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "387",
+          "text": "When my mom had breast cancer a few years ago. I wanted to do everything I could to be there for her."
+        },
+        "speaker_b": {
+          "speaker_idx": "475",
+          "text": "That's terrible to hear. Were you eventually able to be there?"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "387",
+          "text": "I was and she was had a full recovery. "
+        },
+        "speaker_b": {
+          "speaker_idx": "475",
+          "text": "That's great news. I don't know what I would do if my mom passed."
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "387",
+          "text": "Me neither_comma_ my mom means so much to me. "
+        },
+        "speaker_b": {
+          "speaker_idx": "475",
+          "text": "Me too. I'm glad everytihng worked out in the end for you."
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "387",
+          "text": "Do you get to see your mom often?"
+        },
+        "speaker_b": {
+          "speaker_idx": "475",
+          "text": "Not very often. She lives about 7 hours away driving time."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:4190_conv:8381",
+    "scenario": "I am happy today to my work willing to be the best",
+    "emotion_label": "grateful",
+    "speaker_a_idx": "264",
+    "speaker_b_idx": "509",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "264",
+          "text": "Having a good job is something to thank"
+        },
+        "speaker_b": {
+          "speaker_idx": "509",
+          "text": "To thank whom?"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "264",
+          "text": "to life God to that higher energy"
+        },
+        "speaker_b": {
+          "speaker_idx": "509",
+          "text": "Is that who got you the job?"
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "264",
+          "text": "Nobody ... that's why I'm grateful"
+        },
+        "speaker_b": {
+          "speaker_idx": "509",
+          "text": "What job do you have?"
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "264",
+          "text": "I'm an administrative assistant for a construction company"
+        },
+        "speaker_b": {
+          "speaker_idx": "509",
+          "text": "Are you in a union?"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:4790_conv:9580",
+    "scenario": "I just drove from Northern California to Florida. I knew I could do it without a problem_comma_ and I was right. I'd done it before_comma_ in the opposite direction_comma_ so I knew I was capable of making such a trip.",
+    "emotion_label": "confident",
+    "speaker_a_idx": "343",
+    "speaker_b_idx": "53",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "Well_comma_ what a trip that was. I just drove from Northern California to Florida. I just knew there would be no problems_comma_ and I was right."
+        },
+        "speaker_b": {
+          "speaker_idx": "53",
+          "text": "Oh wow_comma_ what a long trip. How long did it take?"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "Six days in all_comma_ but I wasn't rushing it. I wanted to see a bit of the country. It was amazing actually."
+        },
+        "speaker_b": {
+          "speaker_idx": "53",
+          "text": "That is a long time to be in the car for sure."
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "It's not so bad really. You get used to it. If you remember to stop and stretch now and again you're ok. And there are some decent rest areas_comma_ some with free coffee!"
+        },
+        "speaker_b": {
+          "speaker_idx": "53",
+          "text": "Oh well that's a plu!"
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "Oh yes. Anything to keep the eyes open and on the road!"
+        },
+        "speaker_b": {
+          "speaker_idx": "53",
+          "text": "So where did you stop along the way?"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:5499_conv:10999",
+    "scenario": "I battled the crowds at the huge store in town and I won!  The kids are ready for school tomorrow!",
+    "emotion_label": "prepared",
+    "speaker_a_idx": "90",
+    "speaker_b_idx": "262",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "90",
+          "text": "I fought off hordes of people shopping for school stuff all at the same time and I won!  I got everything on their lists!"
+        },
+        "speaker_b": {
+          "speaker_idx": "262",
+          "text": "Was it like black friday? lol"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "90",
+          "text": "YES.  *chuckle!*  School starts tomorrow here and it was absolutely insane.  The worst part was_comma_ usually I go to the store regularly before 10A because there's less people in there and I can just kinda stroll through the aisles.  Oh no_comma_ not today.  It was just about elbow to elbow!"
+        },
+        "speaker_b": {
+          "speaker_idx": "262",
+          "text": "Stick to your routine next time"
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "90",
+          "text": "I have to grocery shop on Thursday and hopefully the furor will have died down.  But I was in the checkout line and I swore that next year_comma_ I'm ordering stuff online and having it all shipped and just keeping my happy self at home!  "
+        },
+        "speaker_b": {
+          "speaker_idx": "262",
+          "text": "I hear ya! I am definitely shopping online"
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "90",
+          "text": "Especially since I was just browsing and a lot of online places have deals better than the ones in store!"
+        },
+        "speaker_b": {
+          "speaker_idx": "262",
+          "text": "plus you can usually get some kind of cash back. I love deals"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:6682_conv:13364",
+    "scenario": " A few weeks ago a neighbor of mine knocked on the door and handed me some Scottish cheese (I'm Scottish). She had been in SF and saw the cheese_comma_ so bought some. What a special thing to do!",
+    "emotion_label": "surprised",
+    "speaker_a_idx": "343",
+    "speaker_b_idx": "573",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "Well_comma_ don't you know_comma_ one of my neighbors who works for AA was in San Francisco recently and saw some Scottish cheese (I'm Scottish). So she bought some and brought it to me. How nice of her to do that!"
+        },
+        "speaker_b": {
+          "speaker_idx": "573",
+          "text": "That was nice! What does Scottish cheese taste like?"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "This particular one was a cheddar and it tends to be from smaller producers and is creamier and more flavorful than the cheeses we typically get here."
+        },
+        "speaker_b": {
+          "speaker_idx": "573",
+          "text": "Cheddar is one of my favorites. I live pretty close to Cabot Creamery and I love their sharp cheddar."
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "Ooh_comma_ I haven't tried Cabot. Must look out for it. The cheddar I normally get is from Tillamook. I think it's from Oregon. Where's Cabot from?"
+        },
+        "speaker_b": {
+          "speaker_idx": "573",
+          "text": "It's located in a small farming town in Vermont. I went on a tour of their factory once and it was interesting to see the cheese being made."
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "I've never done that. Wonder if there's a cheese factory near me. I'm in NC_comma_ where the people almost all seem as nice as my kind neighbor!"
+        },
+        "speaker_b": {
+          "speaker_idx": "573",
+          "text": "You should definitely check to see_comma_ or stop by Cabot if you ever visit Vermont."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:6696_conv:13392",
+    "scenario": "My family came to visit me last weekend_comma_ i was looking forward to catching up with them. ",
+    "emotion_label": "anticipating",
+    "speaker_a_idx": "290",
+    "speaker_b_idx": "305",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "290",
+          "text": "I spent last weekend with most of my family_comma_ they live out of state and i don't see them often."
+        },
+        "speaker_b": {
+          "speaker_idx": "305",
+          "text": "Did you have a good time visiting with them?"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "290",
+          "text": "I did_comma_ Yes. Work has been hectic lately so i was really looking forward to unwinding with them. "
+        },
+        "speaker_b": {
+          "speaker_idx": "305",
+          "text": "What did you guys do?"
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "290",
+          "text": "We ate good food_comma_ drank wine and went swimming. "
+        },
+        "speaker_b": {
+          "speaker_idx": "305",
+          "text": "That sounds fun.  Was the weather nice?"
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "290",
+          "text": "It was_comma_ kind of hot but not enough to complain about. "
+        },
+        "speaker_b": {
+          "speaker_idx": "305",
+          "text": "What sort of food did you eat?"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:6824_conv:13648",
+    "scenario": "Someone hit my mailbox last night and knocked it over. They didn't even have the guts to stop and tell me about it. ",
+    "emotion_label": "furious",
+    "speaker_a_idx": "576",
+    "speaker_b_idx": "296",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "576",
+          "text": "I had a bad morning when I went to check my mail."
+        },
+        "speaker_b": {
+          "speaker_idx": "296",
+          "text": "Oh man...I hate checking the mail..it could be something crappy"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "576",
+          "text": "Especially when you find your mailbox laying in about 10 pieces after someone knocked it down last night. "
+        },
+        "speaker_b": {
+          "speaker_idx": "296",
+          "text": "Oh god- Do you live in the country?"
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "576",
+          "text": "Not really. I live in town_comma_ but it's a small town."
+        },
+        "speaker_b": {
+          "speaker_idx": "296",
+          "text": "Then the person might be caught_comma_ do you have a camera? That is really crappy of someone! I have seen people put metal or wood pallets next to their mailboxes because of people doing stuff like this"
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "576",
+          "text": "That's a good idea. I might do that. We don't have a camera because we don't normally have any troubles."
+        },
+        "speaker_b": {
+          "speaker_idx": "296",
+          "text": "It's a good idea to have one just in case. Murders_comma_ robberies etc happen even in small/nice towns. Just for your safety "
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:7039_conv:14078",
+    "scenario": "I was just going through all my high school yearbooks and it made me miss old times. It's crazy how time goes by so fast. ",
+    "emotion_label": "sentimental",
+    "speaker_a_idx": "576",
+    "speaker_b_idx": "389",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "576",
+          "text": "I recently went down memory lane was looked at all my high school yearbooks. "
+        },
+        "speaker_b": {
+          "speaker_idx": "389",
+          "text": "Oh yeah?  Do you still look awesome like you did back then?"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "576",
+          "text": "Well.... maybe not as awesome. lol But I do try to keep in shape. It was good seeing all my old friends. "
+        },
+        "speaker_b": {
+          "speaker_idx": "389",
+          "text": "Yeah I bet.  Do you still keep in touch with any of them?"
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "576",
+          "text": "I do a lot of them but some have moved away and we just lost touch. "
+        },
+        "speaker_b": {
+          "speaker_idx": "389",
+          "text": "Yeah.  Maybe you should hit them up on FB for a reunion?"
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "576",
+          "text": "That's a good idea! "
+        },
+        "speaker_b": {
+          "speaker_idx": "389",
+          "text": "I bet you all would live it up and have a blast!"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:7735_conv:15470",
+    "scenario": "I am starting a new phase in my life. Completed all debt _comma_ new start",
+    "emotion_label": "hopeful",
+    "speaker_a_idx": "70",
+    "speaker_b_idx": "567",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "70",
+          "text": "I am starting a new phase in my life. Completed all debt and off to a new start"
+        },
+        "speaker_b": {
+          "speaker_idx": "567",
+          "text": "I can hear the sigh of relief in your voice. I bet your anxious about what the next chapter will be. "
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "70",
+          "text": "yes very. but I know that it will be good. "
+        },
+        "speaker_b": {
+          "speaker_idx": "567",
+          "text": "I can tell your proud of yourself. Im happy for you!"
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "70",
+          "text": "Thanks! I hope to learn from my mistake and continue to progress"
+        },
+        "speaker_b": {
+          "speaker_idx": "567",
+          "text": "You will be fine! Stay optimistic about it"
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "70",
+          "text": "I try to be. it can be difficult on some days_comma_ but I think I have a good attitude towards most things"
+        },
+        "speaker_b": {
+          "speaker_idx": "567",
+          "text": "I agree_comma_ but having great joy in life helps"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:7774_conv:15548",
+    "scenario": "Well_comma_ last night I was so fed-up with the racket coming from the upstairs apartment_comma_ I put jazz music on quite loudly and went to bed. I really shouldn't have done that!",
+    "emotion_label": "ashamed",
+    "speaker_a_idx": "343",
+    "speaker_b_idx": "463",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "Ok_comma_ so the people upstairs were making a terrible noise last night and I'd had enough. I put jazz on quite loudly and went to bed. I really shouldn't have done that!"
+        },
+        "speaker_b": {
+          "speaker_idx": "463",
+          "text": "oh no what happened?"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "Well_comma_ they were shouting and stomping around_comma_ so I lost it! This morning_comma_ they've been quiet as church mice_comma_ so I guess it worked :)"
+        },
+        "speaker_b": {
+          "speaker_idx": "463",
+          "text": "that would really help if it was a permanent solution"
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "Yeah_comma_ I really do feel bad_comma_ but it's been going on for over a year."
+        },
+        "speaker_b": {
+          "speaker_idx": "463",
+          "text": "yeah enough is enough. i totally can't say i blame you."
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "Perhaps I'll try classical music next time - that might totally shut them up_comma_ lol."
+        },
+        "speaker_b": {
+          "speaker_idx": "463",
+          "text": "bwahaha not to mention it will help you get some relaxing sleep."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:7872_conv:15745",
+    "scenario": "Well_comma_ I've finally found my perfect restaurant/grocery store. I stopped by the other day and bought some food and couldn't have been more pleased with everything there!",
+    "emotion_label": "content",
+    "speaker_a_idx": "343",
+    "speaker_b_idx": "239",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "I just enjoyed grocery shopping for the first time in a very long time. I've found my perfect restaurant/store and spent a very happy 40 mins or so wandering around it."
+        },
+        "speaker_b": {
+          "speaker_idx": "239",
+          "text": "That's great! Did you get anything you are especially excited about? It's a restaurant and a store?"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "Yes_comma_ it's both. I got a chickpea curry with basmati rice that a local Indian lady made. And a bag of dragon tongue beans_comma_ which are delicious!"
+        },
+        "speaker_b": {
+          "speaker_idx": "239",
+          "text": "Dragon tongue beans! I've never heard of them! What do they look like?"
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "They're the same shape as regular green beans_comma_ but lighter in color and they have red streaks through them. You treat them as you would green beans."
+        },
+        "speaker_b": {
+          "speaker_idx": "239",
+          "text": "I will have to look for those. We have a huge variety of foods where I live_comma_ but this is new to me. "
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "What I love about this store is it sources all of its produce locally and its all organic. So you get some strange_comma_ different things to try!"
+        },
+        "speaker_b": {
+          "speaker_idx": "239",
+          "text": "It sounds amazing! Are the prices good?"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:8129_conv:16259",
+    "scenario": "I recently moved from California to North Carolina. It was ok while my friend (who drove me across the country) was here. But after he left I realized I knew absolutely nobody. It was not a good feeling.",
+    "emotion_label": "lonely",
+    "speaker_a_idx": "343",
+    "speaker_b_idx": "244",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "I recently moved from California to North Carolina and suddenly realized I knew absolutely nobody. It was a horrible feeling."
+        },
+        "speaker_b": {
+          "speaker_idx": "244",
+          "text": "That sucks. Why did you move from california?"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "My rent tripled in three years. I couldn't afford to stay - just too expensive. Anyway_comma_ a friend had driven across with me and it wasn't until he'd gone that I realized I was alone. Silly_comma_ huh?!"
+        },
+        "speaker_b": {
+          "speaker_idx": "244",
+          "text": "That's really common actually. There's a big exodus from there.  They voted for high taxes and now people are abandoning the state beacuse the cost of living is too high."
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "The two things I found that were really bad were rents and gas. Everything else was pretty much the same as other places I've lived. So sad - where I lived was lovely."
+        },
+        "speaker_b": {
+          "speaker_idx": "244",
+          "text": "The weather is nice in parts of california_comma_ I've been there."
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "The North is my favorite area - north of San Francisco. Where did you go?"
+        },
+        "speaker_b": {
+          "speaker_idx": "244",
+          "text": "My sister got married at Laguna niguel"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:8212_conv:16424",
+    "scenario": "When I moved into this apartment my next door neighbor had an old beagle. He was a lovely pooch. The poor dog had cancer and just before Thanksgiving he had to be put to sleep. I looked for that wee dog for weeks afterwards.",
+    "emotion_label": "sad",
+    "speaker_a_idx": "343",
+    "speaker_b_idx": "244",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "My neighbor used to have an old beagle - a lovely pooch. He died of cancer just before Thanksgiving. I looked for him for weeks - I miss him."
+        },
+        "speaker_b": {
+          "speaker_idx": "244",
+          "text": "That's so sad.  I've lost dogs before.  I know how you feel :("
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "Yeah. I used to see him when I was out on my porch and he'd come out for a sniff around or a tinkle. He was so sweet and gentle."
+        },
+        "speaker_b": {
+          "speaker_idx": "244",
+          "text": "Yeah dogs are man's best friend."
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "They sure are. I actually prefer them to some humans I know! Do you have a dog at the moment?"
+        },
+        "speaker_b": {
+          "speaker_idx": "244",
+          "text": "Yes I've got one.  She's a stray that showed up to work one day."
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "That's wonderful_comma_ that you were able to take her in. Good for you! More people should act like that."
+        },
+        "speaker_b": {
+          "speaker_idx": "244",
+          "text": "She's been a great dog. I've got no complaints or regrets."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:8872_conv:17744",
+    "scenario": "When my neighbors were away for a week I enjoyed a new lease of life. Peace and quiet_comma_ able to do what I wanted_comma_ when I wanted. It was lovely.",
+    "emotion_label": "content",
+    "speaker_a_idx": "343",
+    "speaker_b_idx": "643",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "I had the most wonderful week recently. My neighbors weren't here and I could do whatever I wanted without them stomping on my head!"
+        },
+        "speaker_b": {
+          "speaker_idx": "643",
+          "text": "That sounds like a relief."
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "It was. I can't even brush my teeth at 8am without one or the other of them thumping around upstairs."
+        },
+        "speaker_b": {
+          "speaker_idx": "643",
+          "text": "It seems like it's a lot of ruckus_comma_ I've visited friends who have your situation and I can only imagine. "
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "That blessed week was so peaceful and calming. Everything felt right in my world. Then they came back!"
+        },
+        "speaker_b": {
+          "speaker_idx": "643",
+          "text": "Glad you enjoyed that short period of peace. Maybe soon you will get new neighbors or you can get a better place."
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "Getting a new apartment soon. At least the new neighbors will hopefully be at work during the day."
+        },
+        "speaker_b": {
+          "speaker_idx": "643",
+          "text": "Oh_comma_ good. I'm sure it will be an improvement from your current situation."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:9033_conv:18067",
+    "scenario": "Anxious awaiting son to start college",
+    "emotion_label": "anticipating",
+    "speaker_a_idx": "562",
+    "speaker_b_idx": "463",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "562",
+          "text": "My eldest son is off and is starting his first year in college.  Im so nervous for him!"
+        },
+        "speaker_b": {
+          "speaker_idx": "463",
+          "text": "don't be. i'm sure you raised him right. he will be starting his new adventure"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "562",
+          "text": "I think it's more stressful for me than it is for him!  I just want the best for him_comma_ just not used to not being there with him."
+        },
+        "speaker_b": {
+          "speaker_idx": "463",
+          "text": "i'm sure he's cool as a cucumber while you are a nervous wreck. it will be fine."
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "562",
+          "text": "Thanks!  I m sure it will be to just have to get over it and let him grow up.  Gotta lose the control freak in me at some point right?"
+        },
+        "speaker_b": {
+          "speaker_idx": "463",
+          "text": "it will be find. have a little fiath in him and you will see"
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "562",
+          "text": "Cant wait to see what he can do_comma_  Its exciting too!  "
+        },
+        "speaker_b": {
+          "speaker_idx": "463",
+          "text": "it's very exciting. i wish you both all the best."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:9474_conv:18949",
+    "scenario": "My cousin recently sent me a video she'd taken with her phone_comma_ It was a tour of my home village. What I saw horrified me and made me sick - they've built all manner of hideous buildings in really prominent places!",
+    "emotion_label": "disgusted",
+    "speaker_a_idx": "343",
+    "speaker_b_idx": "53",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "My cousin recently sent me a video from her phone of my home village. What I saw made me mad and sad!"
+        },
+        "speaker_b": {
+          "speaker_idx": "53",
+          "text": "Where is your home village?"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "In the North of Scotland. It used to be a quiet little place_comma_ and now there are hideous buildings in really prominent places!"
+        },
+        "speaker_b": {
+          "speaker_idx": "53",
+          "text": "That's a shame. I\"m sorry to hear that."
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "Me to. I was even considering moving back there some day_comma_ but not after seeing the mess the planners have made of it."
+        },
+        "speaker_b": {
+          "speaker_idx": "53",
+          "text": "Do you live in the United States now?"
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "Yes. I've been here for about 20 years now and love it. But there's something about where I grew up which pulls (or rather pulled) me back."
+        },
+        "speaker_b": {
+          "speaker_idx": "53",
+          "text": "Yes it sounds like it was a great place to grow up."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:9582_conv:19164",
+    "scenario": "One of my neighbors (next building and two floors up) insists on playing talk radio every morning with his door open. It's blaring out and driving me nuts!!",
+    "emotion_label": "annoyed",
+    "speaker_a_idx": "343",
+    "speaker_b_idx": "657",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "One of my neighbors (next building and two floors up) plays talk radio every morning Very Loudly."
+        },
+        "speaker_b": {
+          "speaker_idx": "657",
+          "text": "Urgh that sounds like the worst! How early?"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "Not until about 8am_comma_ but it's so loud I can hear it in my first floor apartment with the doors and windows closed. Idiot man!"
+        },
+        "speaker_b": {
+          "speaker_idx": "657",
+          "text": "So inconsiderate! It reminds me of my neighbours doing building work one morning at 6AM!"
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "Yikes! Why are some people such inconsiderate creeps? It makes me really mad!"
+        },
+        "speaker_b": {
+          "speaker_idx": "657",
+          "text": "Me too! "
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "I've called management twice about it and both times he quietened down - for about two days. Then up it goes again!"
+        },
+        "speaker_b": {
+          "speaker_idx": "657",
+          "text": "How many times do you need to tell them!? :("
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:10542_conv:21084",
+    "scenario": "I bought a 20 foot boat. I believe it will be able to handle the large lake that I will be taking it on. ",
+    "emotion_label": "trusting",
+    "speaker_a_idx": "387",
+    "speaker_b_idx": "657",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "387",
+          "text": "I bought a 20 foot boat. I believe it will be able to handle the large lake that I will be taking it on."
+        },
+        "speaker_b": {
+          "speaker_idx": "657",
+          "text": "Wow! A 20 foot boat_comma_ that must be amazing to take out on the lake! How much did it cost you?"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "387",
+          "text": "It cost me around $30_comma_000. It has all the latest features_comma_ that should keep me safe in all but the most extreme conditions. "
+        },
+        "speaker_b": {
+          "speaker_idx": "657",
+          "text": "Id love to own a boat_comma_ are you using it for leisure or fishing etc? "
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "387",
+          "text": "It has been a dream of mine for a long time. I am mainly going to use it for fishing. But might have to take my wife tubing to make her happy. "
+        },
+        "speaker_b": {
+          "speaker_idx": "657",
+          "text": "They both sound like great plans! Tubing would be a great way to keep her happy while you fish haha!"
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "387",
+          "text": "We should have a lot of fun this summer with it! Makes up for all the hard work saving up for it. "
+        },
+        "speaker_b": {
+          "speaker_idx": "657",
+          "text": "I hope you do! It makes you feel like you've actually earned it!"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:10876_conv:21753",
+    "scenario": "My wife made me pancakes for breakfast. I have a full belly and feel rather happy now. ",
+    "emotion_label": "content",
+    "speaker_a_idx": "387",
+    "speaker_b_idx": "449",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "387",
+          "text": "My wife made me pancakes for breakfast. I have a full belly and feel rather happy now. "
+        },
+        "speaker_b": {
+          "speaker_idx": "449",
+          "text": "Yum!!! I love pancakes. Is it your favorite food too?"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "387",
+          "text": "One of my favorite breakfast foods. She also made some thick sliced bacon. She treats me so well."
+        },
+        "speaker_b": {
+          "speaker_idx": "449",
+          "text": "That is great you have a sweet wife! "
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "387",
+          "text": "For sure_comma_ no other woman I would rather have. "
+        },
+        "speaker_b": {
+          "speaker_idx": "449",
+          "text": "It is so great to hear about a happy couple :)"
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "387",
+          "text": "How can I complain when she gets up early to make me such a great meal!"
+        },
+        "speaker_b": {
+          "speaker_idx": "449",
+          "text": "I bet she is a great cook!"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:10889_conv:21779",
+    "scenario": "I saw my neighbor bought the car I have always wanted. I wish I was in a a better financial position to buy one. ",
+    "emotion_label": "jealous",
+    "speaker_a_idx": "387",
+    "speaker_b_idx": "659",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "387",
+          "text": "I saw my neighbor bought the car I have always wanted. I wish I was in a a better financial position to buy one."
+        },
+        "speaker_b": {
+          "speaker_idx": "659",
+          "text": "What kind of car is it? "
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "387",
+          "text": "Subaru Brat_comma_ best car ever made. Its like a car and a t ruck all in one. "
+        },
+        "speaker_b": {
+          "speaker_idx": "659",
+          "text": "ooh nice! just start to SAVE_comma_ SAVE_comma_SAVE where ever you can and you will get there."
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "387",
+          "text": "I know_comma_ it would look perfect in front of my double wide mobile home! There is a used one on the corner for $350. But that will take me months to save up. "
+        },
+        "speaker_b": {
+          "speaker_idx": "659",
+          "text": "Time goes by so fast. You'll see. "
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "387",
+          "text": "Yeah_comma_ or I could buy more scratch offs at the gas station and hit it big. "
+        },
+        "speaker_b": {
+          "speaker_idx": "659",
+          "text": "LOL_comma_ well there is always luck!"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:11019_conv:22039",
+    "scenario": "They arrested 9 people at a nearby farm for animal cruelty and they are already out on bond!",
+    "emotion_label": "furious",
+    "speaker_a_idx": "90",
+    "speaker_b_idx": "410",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "90",
+          "text": "They arrested 9 people at a nearby farm for animal cruelty and they are already out of jail on bond!"
+        },
+        "speaker_b": {
+          "speaker_idx": "410",
+          "text": "Oh_comma_ that's not right. I have a rescue dog_comma_ she had a litter of puppies at a puppy mill before she was a year. "
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "90",
+          "text": "Wow!  It makes me sad how people can be so cruel to animals that don't have the ability to fight back.  The rescue shelters here have been working overtime to get things straightened out at that farm."
+        },
+        "speaker_b": {
+          "speaker_idx": "410",
+          "text": "I could chat with you all day! We have a lot in common- I feel the same way. Keep chatting? Poor rescue animals. "
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "90",
+          "text": "Yeah.  But I'm glad at least here we have enough agencies [and people volunteering their time] that hopefully_comma_ those animals can find good care and good homes."
+        },
+        "speaker_b": {
+          "speaker_idx": "410",
+          "text": "That's great! So sad for those poor animals. "
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "90",
+          "text": "And in my opinion_comma_ the bond for those people was nowhere near high enough - they should have had to stay in jail!"
+        },
+        "speaker_b": {
+          "speaker_idx": "410",
+          "text": "They should- they say people who hurt animals will hurt people too. "
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:11856_conv:23712",
+    "scenario": "I like to take treats to the retirement home_comma_ especially the people with no family.",
+    "emotion_label": "caring",
+    "speaker_a_idx": "633",
+    "speaker_b_idx": "389",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "633",
+          "text": "I enjoy visiting the nursing home on occasion."
+        },
+        "speaker_b": {
+          "speaker_idx": "389",
+          "text": "Oh yeah?  Do you know someone that lives there?"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "633",
+          "text": "Not really_comma_ I take my daughter to see them_comma_ so many of them have no visitors at all."
+        },
+        "speaker_b": {
+          "speaker_idx": "389",
+          "text": "Yeah.  That's awesome that you do that though.  Makes for some special moments with your daughter and teaches her stuff."
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "633",
+          "text": "She likes to bake_comma_ so we take them what she makes :)"
+        },
+        "speaker_b": {
+          "speaker_idx": "389",
+          "text": "That sounds cool!  I bet she cooks good!"
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "633",
+          "text": "She is pretty good for an eleven year old_comma_ better than I was."
+        },
+        "speaker_b": {
+          "speaker_idx": "389",
+          "text": "haha same here!  "
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:12024_conv:24049",
+    "scenario": "I was sorting through some stuff recently and came across some old Christmas cards. It was lovely to read them and remember the friends and family who sent them!",
+    "emotion_label": "sentimental",
+    "speaker_a_idx": "343",
+    "speaker_b_idx": "27",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "I found some old Christmas cards the other day and had a lovely time reading them and reminiscing about the people who sent them."
+        },
+        "speaker_b": {
+          "speaker_idx": "27",
+          "text": "That must have been nice. I keep cards too."
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "It was so nice. I'm terrible about throwing cards out. I feel_comma_ if someone's taken the time to write_comma_ I should preserve it. Does that sound silly?"
+        },
+        "speaker_b": {
+          "speaker_idx": "27",
+          "text": "Of course not. There is so much paper in this house. I keep cards_comma_ photos_comma_ school projects. Everything. We arent here forever"
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "That's very true. My Dad kept everything too. When he passed we had quite a task sorting through things. I think my brother's still at it!"
+        },
+        "speaker_b": {
+          "speaker_idx": "27",
+          "text": "I found lots of things to pass down when my grandmother passed. I think they passed down their hoarding to us lol"
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "I believe you are right! My family are going to go nuts when they see what they've got to deal with_comma_ lol."
+        },
+        "speaker_b": {
+          "speaker_idx": "27",
+          "text": "Lol. Me too!!"
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:12070_conv:24141",
+    "scenario": "I'm teaching my daughter how to drive_comma_ and so far_comma_ so good!",
+    "emotion_label": "trusting",
+    "speaker_a_idx": "90",
+    "speaker_b_idx": "653",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "90",
+          "text": "I'm teaching my daughter how to drive_comma_ and so far_comma_ so good!"
+        },
+        "speaker_b": {
+          "speaker_idx": "653",
+          "text": "That is wonderful_comma_ I imagine she is very excited."
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "90",
+          "text": "She is!  At first_comma_ though_comma_ she was very nervous.  I told her we could start off slow - her dad lives 1 mile from me down a quiet road_comma_ so we started driving back and forth between the two houses."
+        },
+        "speaker_b": {
+          "speaker_idx": "653",
+          "text": "Okay i see well_comma_ take your time she will be getting her liscense soon"
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "90",
+          "text": "Hopefully by the first of the year.  We've worked up to driving to the dollar store 5 miles away.  She's still a little nervous but she's getting better and more confident the more we practice."
+        },
+        "speaker_b": {
+          "speaker_idx": "653",
+          "text": "She just needs to get her confidence and I am sure you are a great teacher."
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "90",
+          "text": "I do what I can where I can.  Can't wait for our hard work to pay off and she gets her license!"
+        },
+        "speaker_b": {
+          "speaker_idx": "653",
+          "text": "It will definitely paid off and I am rooting for her."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:12083_conv:24166",
+    "scenario": "I'm so lucky - I have a brother I can trust absolutely to do the right thing at all times. When we had to sell a property he dealt with everything and it was all carried out perfectly.",
+    "emotion_label": "trusting",
+    "speaker_a_idx": "343",
+    "speaker_b_idx": "27",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "My brother and I recently had to sell a house and he dealt with everything. I'm so lucky to have a brother I can rely on and who I know won't try and con me."
+        },
+        "speaker_b": {
+          "speaker_idx": "27",
+          "text": "Thats neat. Do you guys make a lot of money?"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "We did and he was so precise with who got what and made sure he sent me my share quickly. He's such a neat brother in so many regards. I always know he'll be there for anyone who needs help."
+        },
+        "speaker_b": {
+          "speaker_idx": "27",
+          "text": "I wish my siblings were like that. We should be more supportive and close like that"
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "We weren't always close. When we were kids we were always fighting. It wasn't until we got older that we got closer. We're best of friends now."
+        },
+        "speaker_b": {
+          "speaker_idx": "27",
+          "text": "I am jealous lol"
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "Don't be! There are many_comma_ many types of relationships and I don't think ours is necessarily typical. It's just the way it is :)"
+        },
+        "speaker_b": {
+          "speaker_idx": "27",
+          "text": "I will work on it with my family. "
+        }
+      }
+    ]
+  },
+  {
+    "id": "hit:12110_conv:24220",
+    "scenario": "I was so upset when I heard my Grandma had passed. I was overseas and didn't know about it as nobody could contact me.",
+    "emotion_label": "devastated",
+    "speaker_a_idx": "343",
+    "speaker_b_idx": "27",
+    "num_turns": 4,
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "I was over here in the US when my Grandma passed in Scotland. I was so upset - nobody could get hold of me to tell me and her funeral was over before I knew about it."
+        },
+        "speaker_b": {
+          "speaker_idx": "27",
+          "text": "Thats sad. Have you been to Scotand since?"
+        }
+      },
+      {
+        "turn_id": 2,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "Only for funerals_comma_ unfortunately. Both my parents have since died. Unpleasant fact of life_comma_ I'm afraid."
+        },
+        "speaker_b": {
+          "speaker_idx": "27",
+          "text": "Im sorry to hear that. Were you born there?"
+        }
+      },
+      {
+        "turn_id": 3,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "Yes I was. I didn't come to the US until I was in my 30s. Didn't expect my Grandma to pass the minute I got here_comma_ but she was 96_comma_ so it shouldn't have been such a surprise!"
+        },
+        "speaker_b": {
+          "speaker_idx": "27",
+          "text": "96! Wow. Thats a full life!"
+        }
+      },
+      {
+        "turn_id": 4,
+        "speaker_a": {
+          "speaker_idx": "343",
+          "text": "She was as fit as a flea too. She tripped and broke her hip and got a bad infection in the hospital. That's what she died of!"
+        },
+        "speaker_b": {
+          "speaker_idx": "27",
+          "text": "Wow. She probably couldve kept going for years if it wasnt for that."
+        }
+      }
+    ]
+  }
+]

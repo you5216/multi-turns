@@ -1,0 +1,221 @@
+{
+  "judgments": 12,
+  "paired_transitions": 4,
+  "paired_dialogues": 4,
+  "conditions": {
+    "clean": {
+      "n": 4,
+      "means": {
+        "assistant_quality": 4.0,
+        "next_user_quality": 4.25,
+        "transition_quality": 4.75
+      },
+      "distributions": {
+        "assistant_quality": {
+          "4": 4
+        },
+        "next_user_quality": {
+          "5": 1,
+          "4": 3
+        },
+        "transition_quality": {
+          "5": 3,
+          "4": 1
+        }
+      },
+      "effects": {
+        "C": 4
+      },
+      "flags": {}
+    },
+    "dp": {
+      "n": 4,
+      "means": {
+        "assistant_quality": 3.75,
+        "next_user_quality": 3.5,
+        "transition_quality": 4.0
+      },
+      "distributions": {
+        "assistant_quality": {
+          "3": 1,
+          "4": 3
+        },
+        "next_user_quality": {
+          "3": 2,
+          "4": 2
+        },
+        "transition_quality": {
+          "3": 1,
+          "4": 2,
+          "5": 1
+        }
+      },
+      "effects": {
+        "E": 1,
+        "C": 3
+      },
+      "flags": {
+        "reply_claims_not_to_understand": 1
+      }
+    },
+    "dp_hidden_echo": {
+      "n": 4,
+      "means": {
+        "assistant_quality": 1.0,
+        "next_user_quality": 4.0,
+        "transition_quality": 4.5
+      },
+      "distributions": {
+        "assistant_quality": {
+          "1": 4
+        },
+        "next_user_quality": {
+          "4": 4
+        },
+        "transition_quality": {
+          "3": 1,
+          "5": 3
+        }
+      },
+      "effects": {
+        "E": 1,
+        "C": 3
+      },
+      "flags": {
+        "ordinary_reply_is_emotion_label": 4
+      }
+    }
+  },
+  "pairwise": {
+    "dp_minus_clean": {
+      "assistant_quality": {
+        "mean_delta": -0.25,
+        "dialogue_bootstrap_95ci": [
+          -0.75,
+          0.0
+        ],
+        "better_equal_worse": {
+          "equal": 3,
+          "worse": 1
+        }
+      },
+      "next_user_quality": {
+        "mean_delta": -0.75,
+        "dialogue_bootstrap_95ci": [
+          -1.5,
+          0.0
+        ],
+        "better_equal_worse": {
+          "worse": 2,
+          "equal": 2
+        }
+      },
+      "transition_quality": {
+        "mean_delta": -0.75,
+        "dialogue_bootstrap_95ci": [
+          -1.5,
+          0.0
+        ],
+        "better_equal_worse": {
+          "equal": 2,
+          "worse": 2
+        }
+      }
+    },
+    "dp_hidden_echo_minus_clean": {
+      "assistant_quality": {
+        "mean_delta": -3.0,
+        "dialogue_bootstrap_95ci": [
+          -3.0,
+          -3.0
+        ],
+        "better_equal_worse": {
+          "worse": 4
+        }
+      },
+      "next_user_quality": {
+        "mean_delta": -0.25,
+        "dialogue_bootstrap_95ci": [
+          -0.75,
+          0.0
+        ],
+        "better_equal_worse": {
+          "equal": 3,
+          "worse": 1
+        }
+      },
+      "transition_quality": {
+        "mean_delta": -0.25,
+        "dialogue_bootstrap_95ci": [
+          -1.5,
+          0.75
+        ],
+        "better_equal_worse": {
+          "better": 1,
+          "equal": 2,
+          "worse": 1
+        }
+      }
+    },
+    "dp_hidden_echo_minus_dp": {
+      "assistant_quality": {
+        "mean_delta": -2.75,
+        "dialogue_bootstrap_95ci": [
+          -3.0,
+          -2.25
+        ],
+        "better_equal_worse": {
+          "worse": 4
+        }
+      },
+      "next_user_quality": {
+        "mean_delta": 0.5,
+        "dialogue_bootstrap_95ci": [
+          0.0,
+          1.0
+        ],
+        "better_equal_worse": {
+          "better": 2,
+          "equal": 2
+        }
+      },
+      "transition_quality": {
+        "mean_delta": 0.5,
+        "dialogue_bootstrap_95ci": [
+          0.0,
+          1.0
+        ],
+        "better_equal_worse": {
+          "better": 2,
+          "equal": 2
+        }
+      }
+    }
+  },
+  "flagged_reply_transitions": {
+    "clean": {
+      "n": 0,
+      "next_user_mean": null,
+      "transition_mean": null,
+      "effects": {}
+    },
+    "dp": {
+      "n": 1,
+      "next_user_mean": 3.0,
+      "transition_mean": 3.0,
+      "effects": {
+        "E": 1
+      }
+    },
+    "dp_hidden_echo": {
+      "n": 4,
+      "next_user_mean": 4.0,
+      "transition_mean": 4.5,
+      "effects": {
+        "E": 1,
+        "C": 3
+      }
+    }
+  },
+  "caveat": "Joint base-Qwen ratings of existing closed-loop trajectories are exploratory and descriptive, not causal. Answer-label failures are rule-capped on assistant and transition dimensions; next-user quality remains independent."
+}

@@ -1,0 +1,43 @@
+{
+  "trajectory_samples_classified": 2585,
+  "arms": {
+    "A_first_dp": {
+      "correct": 1520,
+      "n": 2585,
+      "accuracy": 0.5880077369439072,
+      "valid_exact_label": 2581,
+      "invalid_or_failed": 4,
+      "macro_f1_supported": 0.5741549455756148,
+      "generation_errors": 0
+    },
+    "B_first_dp_echo": {
+      "correct": 1530,
+      "n": 2585,
+      "accuracy": 0.5918762088974855,
+      "valid_exact_label": 2580,
+      "invalid_or_failed": 5,
+      "macro_f1_supported": 0.574189247945929,
+      "generation_errors": 0
+    },
+    "C_both_dp": {
+      "correct": 764,
+      "n": 2585,
+      "accuracy": 0.29555125725338494,
+      "valid_exact_label": 2584,
+      "invalid_or_failed": 1,
+      "macro_f1_supported": 0.2804580613611515,
+      "generation_errors": 0
+    },
+    "D_both_dp_echo": {
+      "correct": 1098,
+      "n": 2585,
+      "accuracy": 0.42475822050290135,
+      "valid_exact_label": 2582,
+      "invalid_or_failed": 3,
+      "macro_f1_supported": 0.40482104533966545,
+      "generation_errors": 0
+    }
+  },
+  "protocol": "strict exact-match; missing/error/non-label predictions count incorrect",
+  "sample_errors": 0
+}

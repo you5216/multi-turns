@@ -1,0 +1,38 @@
+{
+  "sample_count": 102,
+  "reference_trajectory": "/home/likunhao/likunhao52shared/zhx_multi_turns/results/rollout_diagnostics_20261125_100/closed_loop_clean.jsonl",
+  "dp_eta": 34000,
+  "max_embedding_norm": 0.974,
+  "protocol": "fixed clean closed-loop user messages; assistant history remains condition-specific; DP is applied only at selected user turn positions",
+  "scenarios": {
+    "first_only": {
+      "sample_count": 102,
+      "accuracy": 0.5784313725490197,
+      "macro_f1": 0.5509424603174603,
+      "perturbed_positions": "first",
+      "results": "/home/likunhao/likunhao52shared/zhx_multi_turns/results/perturbation_position_ablation_20261125_100/first_only.jsonl"
+    },
+    "last_only": {
+      "sample_count": 102,
+      "accuracy": 0.5490196078431373,
+      "macro_f1": 0.5520900974025974,
+      "perturbed_positions": "last",
+      "results": "/home/likunhao/likunhao52shared/zhx_multi_turns/results/perturbation_position_ablation_20261125_100/last_only.jsonl"
+    },
+    "middle_only": {
+      "sample_count": 68,
+      "accuracy": 0.5735294117647058,
+      "macro_f1": 0.5244791666666667,
+      "perturbed_positions": "middle; only 3- and 4-turn samples",
+      "results": "/home/likunhao/likunhao52shared/zhx_multi_turns/results/perturbation_position_ablation_20261125_100/middle_only.jsonl"
+    },
+    "all_turns": {
+      "sample_count": 102,
+      "accuracy": 0.3333333333333333,
+      "macro_f1": 0.3071078136045241,
+      "perturbed_positions": "all",
+      "results_reused_from": "/home/likunhao/likunhao52shared/zhx_multi_turns/results/shared_clean_trajectory_replay_20261125_retry/shared_clean_simulator_trajectory_dp.jsonl"
+    }
+  },
+  "interpretation_limit": "The middle-only condition excludes two-turn dialogues because they have no distinct middle turn. This is a diagnostic subset, not a causal estimate of accumulated privacy loss."
+}

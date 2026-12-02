@@ -1,0 +1,74 @@
+{
+  "sample_count": 12,
+  "sample_ids": [
+    "hit:11703_conv:23407",
+    "hit:3478_conv:6957",
+    "hit:8116_conv:16233",
+    "hit:9942_conv:19884",
+    "hit:10080_conv:20161",
+    "hit:1607_conv:3215",
+    "hit:4217_conv:8434",
+    "hit:9876_conv:19753",
+    "hit:1755_conv:3510",
+    "hit:3750_conv:7501",
+    "hit:3952_conv:7905",
+    "hit:9602_conv:19205"
+  ],
+  "round_distribution": {
+    "2": 4,
+    "3": 4,
+    "4": 4
+  },
+  "selection": "deterministic stratified sample by simulation_rounds",
+  "base_seed": 20261125,
+  "base_model": "/home/likunhao/likunhao52shared/llms/Qwen3-4B",
+  "lora_adapter": "/home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/model/checkpoint/checkpoint-epoch-02",
+  "simulator_uses_lora": false,
+  "hidden_echo_checkpoint": "/home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/model/checkpoint/hidden_echo_eta34000_20261123/checkpoint-epoch-01",
+  "dp": {
+    "mechanism": "d-chi embedding perturbation",
+    "eta": 34000,
+    "max_embedding_norm": 0.974,
+    "scope": "every user utterance; final classification instruction excluded"
+  },
+  "fixed_mode": "source reference user messages; assistant responses remain generated and enter history",
+  "closed_loop_mode": "user simulator generates each later message from current public history",
+  "experiments": {
+    "fixed_user_trajectory/clean": {
+      "count": 12,
+      "accuracy": 0.8333333333333334,
+      "macro_f1": 0.8518518518518519,
+      "invalid_output_rate": 0.0
+    },
+    "fixed_user_trajectory/dp": {
+      "count": 12,
+      "accuracy": 0.4166666666666667,
+      "macro_f1": 0.3111111111111111,
+      "invalid_output_rate": 0.0
+    },
+    "fixed_user_trajectory/dp_hidden_echo": {
+      "count": 12,
+      "accuracy": 0.5,
+      "macro_f1": 0.5333333333333333,
+      "invalid_output_rate": 0.0
+    },
+    "closed_loop/clean": {
+      "count": 12,
+      "accuracy": 0.8333333333333334,
+      "macro_f1": 0.8148148148148148,
+      "invalid_output_rate": 0.0
+    },
+    "closed_loop/dp": {
+      "count": 12,
+      "accuracy": 0.5833333333333334,
+      "macro_f1": 0.5703703703703703,
+      "invalid_output_rate": 0.0
+    },
+    "closed_loop/dp_hidden_echo": {
+      "count": 12,
+      "accuracy": 0.4166666666666667,
+      "macro_f1": 0.4444444444444444,
+      "invalid_output_rate": 0.0
+    }
+  }
+}

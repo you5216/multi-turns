@@ -1,0 +1,15 @@
+{
+  "shards_with_summary": 26,
+  "selected": 2596,
+  "completed": 2585,
+  "failed": 11,
+  "valid_by_arm": {
+    "A_first_dp": 2573,
+    "B_first_dp_echo": 2264,
+    "C_both_dp": 2583,
+    "D_both_dp_echo": 2333
+  },
+  "replay_completed": 2573,
+  "replay_failed": 12,
+  "checkpoint_objective_warning": "original HiddenEcho learned emotion labels, not conversational replies"
+}

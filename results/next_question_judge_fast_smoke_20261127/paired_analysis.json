@@ -1,0 +1,85 @@
+{
+  "judgments": 6,
+  "dialogues": 2,
+  "score_distributions": {
+    "clean": {
+      "4": 1,
+      "5": 1
+    },
+    "dp": {
+      "3": 1,
+      "4": 1
+    },
+    "dp_hidden_echo": {
+      "4": 1,
+      "5": 1
+    }
+  },
+  "assistant_issues": {
+    "clean": {},
+    "dp": {},
+    "dp_hidden_echo": {}
+  },
+  "next_message_effects": {
+    "clean": {},
+    "dp": {},
+    "dp_hidden_echo": {}
+  },
+  "audit_flags": {
+    "clean": {},
+    "dp": {
+      "reply_claims_not_to_understand": 1
+    },
+    "dp_hidden_echo": {
+      "ordinary_reply_is_emotion_label": 2
+    }
+  },
+  "pairs": {
+    "dp_minus_clean": {
+      "paired_transitions": 2,
+      "paired_dialogues": 2,
+      "better_equal_worse": {
+        "worse": 2
+      },
+      "score_differences": {
+        "-1": 2
+      },
+      "mean_difference_descriptive_only": -1.0,
+      "dialogue_bootstrap_mean_difference_95ci": [
+        -1.0,
+        -1.0
+      ]
+    },
+    "dp_hidden_echo_minus_clean": {
+      "paired_transitions": 2,
+      "paired_dialogues": 2,
+      "better_equal_worse": {
+        "equal": 2
+      },
+      "score_differences": {
+        "0": 2
+      },
+      "mean_difference_descriptive_only": 0.0,
+      "dialogue_bootstrap_mean_difference_95ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "dp_hidden_echo_minus_dp": {
+      "paired_transitions": 2,
+      "paired_dialogues": 2,
+      "better_equal_worse": {
+        "better": 2
+      },
+      "score_differences": {
+        "1": 2
+      },
+      "mean_difference_descriptive_only": 1.0,
+      "dialogue_bootstrap_mean_difference_95ci": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "caveat": "These are base-Qwen judge ratings of existing closed-loop trajectories. They are descriptive, not causal. For concise-score runs, assistant issues and next-message effects are not model-rated; audit flags are deterministic text-screening only."
+}
