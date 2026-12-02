@@ -1,0 +1,17 @@
+{
+  "run_id": "baseline_smoke_20261124",
+  "model": "/home/likunhao/likunhao52shared/llms/Qwen3-4B",
+  "adapter": "/home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/model/checkpoint/checkpoint-epoch-02",
+  "train_data": "/home/likunhao/likunhao52shared/zhx_multi_turns/dataset/EmpatheticDialogues_prepared/train/emp_train.json",
+  "valid_data": "/home/likunhao/likunhao52shared/zhx_multi_turns/dataset/EmpatheticDialogues_prepared/valid/emp_valid.json",
+  "hidden_echo": "/home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/model/checkpoint/hidden_echo_eta34000_20261123/checkpoint-epoch-01",
+  "eta": 34000,
+  "clip": 0.974,
+  "seed": 20261123,
+  "train_limit": 2,
+  "valid_limit": 2,
+  "conditions": [
+    "dp_snd",
+    "dp_gan_dp"
+  ]
+}

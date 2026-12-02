@@ -1,0 +1,36 @@
+{
+  "model": "/home/likunhao/likunhao52shared/llms/Qwen3-4B",
+  "dialogue_sample_id": "ED-0093",
+  "dialogue_rounds": 3,
+  "max_new_tokens": 160,
+  "results": [
+    {
+      "batch_size": 26,
+      "prompt_tokens_per_item": 613,
+      "padded_prompt_tokens": 613,
+      "max_new_tokens": 160,
+      "elapsed_seconds": 35.33,
+      "generated_tokens_per_second": 117.74,
+      "samples_per_second": 0.736,
+      "peak_allocated_gib_by_gpu": [
+        8.79,
+        8.99
+      ],
+      "status": "ok"
+    },
+    {
+      "batch_size": 28,
+      "prompt_tokens_per_item": 613,
+      "padded_prompt_tokens": 613,
+      "max_new_tokens": 160,
+      "elapsed_seconds": 39.13,
+      "generated_tokens_per_second": 114.48,
+      "samples_per_second": 0.715,
+      "peak_allocated_gib_by_gpu": [
+        9.18,
+        9.38
+      ],
+      "status": "ok"
+    }
+  ]
+}

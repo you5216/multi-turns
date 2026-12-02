@@ -18,23 +18,13 @@ logs/
 *.log
 *.pid
 
-# Raw experiment outputs can contain full trajectories and large intermediates.
-# Keep only aggregate JSON summaries and tabular aggregate reports.
-results/**
-!results/**/
-!results/**/accuracy_summary.json
-!results/**/analysis.json
-!results/**/comparison.json
-!results/**/paired_analysis.json
-!results/**/fixed_prefix_analysis.json
-!results/**/closed_loop_metrics.json
-!results/**/source_baseline_metrics.json
-!results/**/metrics.json
-!results/**/mse_by_layer.csv
-
 # Bundled tools and archives are not project source.
 cc-switch
 cc-switch-cli-linux-x64-musl.tar.gz
 
 # Papers are references; keep their extracted notes and scripts instead.
 *.pdf
+
+# The user requested the complete experiment results directory.
+!results/
+!results/**

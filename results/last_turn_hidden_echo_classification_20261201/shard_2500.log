@@ -1,0 +1,12 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<01:00,  6.53it/s]Loading weights:   8%|▊         | 30/398 [00:00<00:02, 143.26it/s]Loading weights:  15%|█▍        | 59/398 [00:00<00:01, 191.90it/s]Loading weights:  23%|██▎       | 91/398 [00:00<00:01, 227.65it/s]Loading weights:  31%|███       | 124/398 [00:00<00:01, 257.90it/s]Loading weights:  39%|███▊      | 154/398 [00:00<00:00, 267.93it/s]Loading weights:  46%|████▌     | 182/398 [00:00<00:00, 265.08it/s]Loading weights:  53%|█████▎    | 212/398 [00:00<00:00, 258.65it/s]Loading weights:  62%|██████▏   | 245/398 [00:01<00:00, 263.28it/s]Loading weights:  70%|██████▉   | 278/398 [00:01<00:00, 281.25it/s]Loading weights:  78%|███████▊  | 311/398 [00:01<00:00, 281.28it/s]Loading weights:  87%|████████▋ | 345/398 [00:01<00:00, 295.96it/s]Loading weights:  95%|█████████▌| 379/398 [00:01<00:00, 298.47it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 264.06it/s]
+[transformers] The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+10/95 completed=10 failed=0
+20/95 completed=20 failed=0
+30/95 completed=30 failed=0
+40/95 completed=40 failed=0
+50/95 completed=50 failed=0
+60/95 completed=60 failed=0
+70/95 completed=70 failed=0
+80/95 completed=80 failed=0
+90/95 completed=90 failed=0
+95/95 completed=95 failed=0

@@ -1,0 +1,17 @@
+{
+  "sample_count": 2755,
+  "conditions": {
+    "dp_snd": {
+      "count": 2755,
+      "accuracy": 0.6519056261343013,
+      "macro_f1": 0.6413694300615281,
+      "invalid_output_rate": 0.004355716878402904
+    },
+    "dp_gan_dp": {
+      "count": 2755,
+      "accuracy": 0.030852994555353903,
+      "macro_f1": 0.023714018633060628,
+      "invalid_output_rate": 0.08566243194192377
+    }
+  }
+}

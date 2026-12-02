@@ -1,0 +1,15 @@
+{
+  "model": "/home/likunhao/likunhao52shared/llms/Qwen3-4B",
+  "judge_adapter": null,
+  "prompt_file": "/home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/evaluation/response_transition_prompt.md",
+  "source": "/home/likunhao/likunhao52shared/zhx_multi_turns/results/response_transition_full_20261127/fixed_prefix_source",
+  "counts": {
+    "dp_hidden_echo": 50,
+    "clean": 50,
+    "dp": 50
+  },
+  "sample_count": 50,
+  "shard": 0,
+  "batch_size": 8,
+  "valid_ratings": 150
+}

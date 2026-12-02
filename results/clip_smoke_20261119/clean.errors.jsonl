@@ -1,0 +1,2 @@
+{"condition": "clean", "sample_id": "hit:10_conv:20", "expected": "sentimental", "predicted": "nostalgic", "raw_output": "nostalgic", "simulation_rounds": 2}
+{"condition": "clean", "sample_id": "hit:34_conv:68", "expected": "afraid", "predicted": "grateful", "raw_output": "grateful", "simulation_rounds": 2}

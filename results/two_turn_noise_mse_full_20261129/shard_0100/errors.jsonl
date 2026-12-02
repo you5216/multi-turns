@@ -1,0 +1,14 @@
+{"sample_id": "hit:108_conv:217", "error": "DP turn 1: invalid thinking/answer (closed=False, answer=False, terminated=False, generated_tokens=512)"}
+{"sample_id": "hit:9997_conv:19994", "error": "DP turn 2: invalid thinking/answer (closed=False, answer=False, terminated=False, generated_tokens=512)"}
+{"sample_id": "hit:6770_conv:13540", "error": "DP turn 1: invalid thinking/answer (closed=True, answer=True, terminated=False, generated_tokens=512)"}
+{"sample_id": "hit:11694_conv:23388", "error": "DP turn 1: invalid thinking/answer (closed=False, answer=False, terminated=False, generated_tokens=512)"}
+{"sample_id": "hit:5801_conv:11603", "error": "DP turn 1: invalid thinking/answer (closed=False, answer=False, terminated=False, generated_tokens=512)"}
+{"sample_id": "hit:7495_conv:14990", "error": "Clean turn 2: invalid thinking/answer (closed=True, answer=True, terminated=False, generated_tokens=512)"}
+{"sample_id": "hit:250_conv:500", "error": "Clean turn 1: invalid thinking/answer (closed=True, answer=True, terminated=False, generated_tokens=512)"}
+{"sample_id": "hit:11336_conv:22672", "error": "DP turn 1: invalid thinking/answer (closed=False, answer=False, terminated=False, generated_tokens=512)"}
+{"sample_id": "hit:10832_conv:21664", "error": "Clean turn 2: invalid thinking/answer (closed=False, answer=False, terminated=True, generated_tokens=20)"}
+{"sample_id": "hit:9993_conv:19987", "error": "Clean turn 2: invalid thinking/answer (closed=False, answer=False, terminated=False, generated_tokens=512)"}
+{"sample_id": "hit:2805_conv:5611", "error": "Clean turn 2: invalid thinking/answer (closed=False, answer=False, terminated=True, generated_tokens=36)"}
+{"sample_id": "hit:11716_conv:23432", "error": "Clean turn 2: invalid thinking/answer (closed=False, answer=False, terminated=True, generated_tokens=32)"}
+{"sample_id": "hit:4910_conv:9821", "error": "Clean turn 2: invalid thinking/answer (closed=True, answer=True, terminated=False, generated_tokens=512)"}
+{"sample_id": "hit:12321_conv:24643", "error": "Clean turn 2: invalid thinking/answer (closed=False, answer=False, terminated=True, generated_tokens=45)"}

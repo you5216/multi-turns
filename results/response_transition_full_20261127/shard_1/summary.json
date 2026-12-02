@@ -1,0 +1,15 @@
+{
+  "model": "/home/likunhao/likunhao52shared/llms/Qwen3-4B",
+  "judge_adapter": null,
+  "prompt_file": "/home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/evaluation/response_transition_prompt.md",
+  "source": "/home/likunhao/likunhao52shared/zhx_multi_turns/results/clean_dp_eta34000_hidden_echo_full_20261123",
+  "counts": {
+    "clean": 1464,
+    "dp": 1464,
+    "dp_hidden_echo": 1464
+  },
+  "sample_count": 1377,
+  "shard": 1,
+  "batch_size": 8,
+  "valid_ratings": 4392
+}

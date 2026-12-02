@@ -1,0 +1,40 @@
+{
+  "sample_count": 102,
+  "data": "/home/likunhao/likunhao52shared/zhx_multi_turns/dataset/EmpatheticDialogues_prepared/valid/emp_valid.json",
+  "bootstrap_samples": 20000,
+  "bootstrap_seed": 20261125,
+  "comparisons": [
+    {
+      "comparison": "clean_to_dp",
+      "count": 102,
+      "a_accuracy": 0.5882352941176471,
+      "b_accuracy": 0.3333333333333333,
+      "accuracy_delta_b_minus_a": -0.2549019607843137,
+      "paired_bootstrap_95_ci": [
+        -0.37254901960784315,
+        -0.13725490196078433
+      ],
+      "a_correct_b_wrong": 36,
+      "a_wrong_b_correct": 10,
+      "both_correct": 24,
+      "both_wrong": 32,
+      "mcnemar_exact_two_sided_p": 0.00015641720852954677
+    },
+    {
+      "comparison": "dp_to_dp_hidden_echo",
+      "count": 102,
+      "a_accuracy": 0.3333333333333333,
+      "b_accuracy": 0.4117647058823529,
+      "accuracy_delta_b_minus_a": 0.0784313725490196,
+      "paired_bootstrap_95_ci": [
+        -0.029411764705882353,
+        0.18627450980392157
+      ],
+      "a_correct_b_wrong": 12,
+      "a_wrong_b_correct": 20,
+      "both_correct": 22,
+      "both_wrong": 48,
+      "mcnemar_exact_two_sided_p": 0.21532714972272515
+    }
+  ]
+}

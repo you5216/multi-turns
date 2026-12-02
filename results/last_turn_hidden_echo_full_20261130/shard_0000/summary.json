@@ -1,0 +1,25 @@
+{
+  "selected": 100,
+  "completed": 99,
+  "failed": 1,
+  "valid_by_arm": {
+    "A_first_dp": 98,
+    "B_first_dp_echo": 89,
+    "C_both_dp": 99,
+    "D_both_dp_echo": 91
+  },
+  "replay_completed": 98,
+  "replay_failed": 1,
+  "eta": 34000,
+  "clip_norm": 0.974,
+  "first_turn": "DP, no HiddenEcho; shared across all arms",
+  "last_turn": "second ordinary answer; no final classification",
+  "thinking_enabled": false,
+  "assistant_adapter": "/home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/model/checkpoint/checkpoint-epoch-02",
+  "user_simulator_adapter": false,
+  "hidden_echo": "/home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/model/checkpoint/hidden_echo_eta34000_20261123/checkpoint-epoch-01",
+  "hidden_echo_training_objective": "causal label cross entropy on noisy multi-turn source dialogues",
+  "checkpoint_objective_compatible": false,
+  "aligned_reference": "A_first_dp generated tokens on shared turn-two history",
+  "elapsed_seconds": 1166.76
+}

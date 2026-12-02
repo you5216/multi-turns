@@ -1,0 +1,17 @@
+{"sample_id": "hit:2359_conv:4719", "error": "DP turn 1: invalid thinking/answer (closed=False, answer=False, terminated=False, generated_tokens=512)"}
+{"sample_id": "hit:5887_conv:11775", "error": "Clean turn 2: invalid thinking/answer (closed=False, answer=False, terminated=False, generated_tokens=512)"}
+{"sample_id": "hit:11331_conv:22663", "error": "Clean turn 1: invalid thinking/answer (closed=False, answer=False, terminated=False, generated_tokens=512)"}
+{"sample_id": "hit:2981_conv:5962", "error": "Clean turn 2: invalid thinking/answer (closed=False, answer=False, terminated=True, generated_tokens=1)"}
+{"sample_id": "hit:10291_conv:20583", "error": "DP turn 2: invalid thinking/answer (closed=True, answer=True, terminated=False, generated_tokens=512)"}
+{"sample_id": "hit:7703_conv:15406", "error": "DP turn 2: invalid thinking/answer (closed=False, answer=False, terminated=False, generated_tokens=512)"}
+{"sample_id": "hit:501_conv:1002", "error": "DP turn 1: invalid thinking/answer (closed=False, answer=False, terminated=False, generated_tokens=512)"}
+{"sample_id": "hit:2813_conv:5626", "error": "DP turn 1: invalid thinking/answer (closed=False, answer=False, terminated=False, generated_tokens=512)"}
+{"sample_id": "hit:7619_conv:15238", "error": "Clean turn 2: invalid thinking/answer (closed=False, answer=False, terminated=True, generated_tokens=100)"}
+{"sample_id": "hit:4267_conv:8535", "error": "Clean turn 2: invalid thinking/answer (closed=False, answer=False, terminated=True, generated_tokens=89)"}
+{"sample_id": "hit:158_conv:317", "error": "Clean turn 2: invalid thinking/answer (closed=False, answer=False, terminated=True, generated_tokens=30)"}
+{"sample_id": "hit:7857_conv:15715", "error": "Clean turn 2: invalid thinking/answer (closed=True, answer=True, terminated=False, generated_tokens=512)"}
+{"sample_id": "hit:347_conv:695", "error": "Clean turn 2: invalid thinking/answer (closed=True, answer=True, terminated=False, generated_tokens=512)"}
+{"sample_id": "hit:8044_conv:16089", "error": "Clean turn 2: invalid thinking/answer (closed=True, answer=True, terminated=False, generated_tokens=512)"}
+{"sample_id": "hit:4936_conv:9873", "error": "Clean turn 2: invalid thinking/answer (closed=False, answer=False, terminated=True, generated_tokens=55)"}
+{"sample_id": "hit:6664_conv:13328", "error": "Clean turn 2: invalid thinking/answer (closed=True, answer=False, terminated=False, generated_tokens=512)"}
+{"sample_id": "hit:6559_conv:13119", "error": "Clean turn 2: invalid thinking/answer (closed=False, answer=False, terminated=True, generated_tokens=73)"}

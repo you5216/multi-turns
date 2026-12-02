@@ -1,0 +1,18 @@
+{
+  "selected": 100,
+  "completed": 88,
+  "failed": 12,
+  "thinking_valid": 367,
+  "thinking_total": 379,
+  "mse_rows": 48840,
+  "eta": 34000,
+  "clip_norm": 0.974,
+  "model": "/home/likunhao/likunhao52shared/llms/Qwen3-4B",
+  "adapter": "/home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/model/checkpoint/checkpoint-epoch-02",
+  "answer_tokens": 512,
+  "max_replay_tokens": 2200,
+  "thinking_enabled": true,
+  "user_simulator_adapter": false,
+  "dp_token_policy": "user message spans only; noisy embeddings and masked IDs",
+  "mse_reference": "C00 on fixed Clean trajectory token sequence"
+}

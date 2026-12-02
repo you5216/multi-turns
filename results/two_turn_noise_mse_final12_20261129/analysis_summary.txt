@@ -1,0 +1,40 @@
+{
+  "run": {
+    "selected": 12,
+    "completed": 12,
+    "failed": 0,
+    "thinking_valid": 48,
+    "thinking_total": 48,
+    "mse_rows": 6660,
+    "eta": 34000,
+    "clip_norm": 0.974,
+    "model": "/home/likunhao/likunhao52shared/llms/Qwen3-4B",
+    "adapter": "/home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/model/checkpoint/checkpoint-epoch-02",
+    "answer_tokens": 512,
+    "max_replay_tokens": 2200,
+    "thinking_enabled": true,
+    "user_simulator_adapter": false,
+    "dp_token_policy": "user message spans only; noisy embeddings and masked IDs",
+    "mse_reference": "C00 on fixed Clean trajectory token sequence"
+  },
+  "complete_trajectories": 12,
+  "divergent_second_questions": 12,
+  "divergent_first_answers": 12,
+  "truncated_answers": 0,
+  "layer_count": 37
+}
+1 C10 answer 12 0.119958
+1 C10 question_end 12 4.074383
+1 C10 thinking 12 0.404218
+2 C01 answer 12 0.055237
+2 C01 question_end 12 3.770529
+2 C01 thinking 12 0.126437
+2 C10 answer 12 0.082476
+2 C10 question_end 12 0.526401
+2 C10 thinking 12 0.113238
+2 C11 answer 12 0.141949
+2 C11 question_end 12 4.200537
+2 C11 thinking 12 0.246299
+2 interaction answer 12 0.022375
+2 interaction question_end 12 0.742375
+2 interaction thinking 12 0.061828

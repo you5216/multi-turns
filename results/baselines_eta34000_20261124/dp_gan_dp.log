@@ -1,0 +1,62 @@
+COMMAND /home/likunhao/likunhao52shared/zhx_multi_turns/env/.venv/bin/python -m multi_turns.evaluation.run_privacy_experiments --model /home/likunhao/likunhao52shared/llms/Qwen3-4B --adapter /home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/model/checkpoint/checkpoint-epoch-02 --dp-eta 34000 --max-embedding-norm 0.974 --seed 20261123 --data /home/likunhao/likunhao52shared/zhx_multi_turns/dataset/EmpatheticDialogues_prepared/valid/emp_valid.json --output-dir /home/likunhao/likunhao52shared/zhx_multi_turns/results/baselines_eta34000_20261124/dp_gan_dp --hidden-echo /home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/model/checkpoint/hidden_echo_eta34000_20261123/checkpoint-epoch-01 --conditions dp_gan_dp --simulator-no-lora --log-every 50 --gan-dp /home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/model/checkpoint/baselines_eta34000_20261124_gan_dp_task/checkpoint-epoch-01
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<00:58,  6.75it/s]Loading weights:   7%|▋         | 26/398 [00:00<00:03, 119.52it/s]Loading weights:  15%|█▍        | 58/398 [00:00<00:01, 191.94it/s]Loading weights:  23%|██▎       | 92/398 [00:00<00:01, 234.17it/s]Loading weights:  31%|███▏      | 125/398 [00:00<00:01, 262.71it/s]Loading weights:  39%|███▉      | 157/398 [00:00<00:00, 263.67it/s]Loading weights:  48%|████▊     | 190/398 [00:00<00:00, 271.08it/s]Loading weights:  56%|█████▋    | 224/398 [00:00<00:00, 289.33it/s]Loading weights:  64%|██████▍   | 256/398 [00:01<00:00, 284.38it/s]Loading weights:  73%|███████▎  | 289/398 [00:01<00:00, 287.68it/s]Loading weights:  81%|████████  | 322/398 [00:01<00:00, 290.42it/s]Loading weights:  88%|████████▊ | 352/398 [00:01<00:00, 291.96it/s]Loading weights:  96%|█████████▌| 382/398 [00:01<00:00, 274.61it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 260.13it/s]
+Samples=2755 labels=32
+Devices=cuda:0 (NVIDIA GeForce RTX 2080 Ti), cuda:1 (NVIDIA GeForce RTX 2080 Ti) LoRA=/home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/model/checkpoint/checkpoint-epoch-02 baselines={'dp_hidden_echo': PosixPath('/home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/model/checkpoint/hidden_echo_eta34000_20261123/checkpoint-epoch-01'), 'dp_snd': None, 'dp_gan_dp': PosixPath('/home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/model/checkpoint/baselines_eta34000_20261124_gan_dp_task/checkpoint-epoch-01')}
+[transformers] The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+dp_gan_dp 50/2755
+dp_gan_dp 100/2755
+dp_gan_dp 150/2755
+dp_gan_dp 200/2755
+dp_gan_dp 250/2755
+dp_gan_dp 300/2755
+dp_gan_dp 350/2755
+dp_gan_dp 400/2755
+dp_gan_dp 450/2755
+dp_gan_dp 500/2755
+dp_gan_dp 550/2755
+dp_gan_dp 600/2755
+dp_gan_dp 650/2755
+dp_gan_dp 700/2755
+dp_gan_dp 750/2755
+dp_gan_dp 800/2755
+dp_gan_dp 850/2755
+dp_gan_dp 900/2755
+dp_gan_dp 950/2755
+dp_gan_dp 1000/2755
+dp_gan_dp 1050/2755
+dp_gan_dp 1100/2755
+dp_gan_dp 1150/2755
+dp_gan_dp 1200/2755
+dp_gan_dp 1250/2755
+dp_gan_dp 1300/2755
+dp_gan_dp 1350/2755
+dp_gan_dp 1400/2755
+dp_gan_dp 1450/2755
+dp_gan_dp 1500/2755
+dp_gan_dp 1550/2755
+dp_gan_dp 1600/2755
+dp_gan_dp 1650/2755
+dp_gan_dp 1700/2755
+dp_gan_dp 1750/2755
+dp_gan_dp 1800/2755
+dp_gan_dp 1850/2755
+dp_gan_dp 1900/2755
+dp_gan_dp 1950/2755
+dp_gan_dp 2000/2755
+dp_gan_dp 2050/2755
+dp_gan_dp 2100/2755
+dp_gan_dp 2150/2755
+dp_gan_dp 2200/2755
+dp_gan_dp 2250/2755
+dp_gan_dp 2300/2755
+dp_gan_dp 2350/2755
+dp_gan_dp 2400/2755
+dp_gan_dp 2450/2755
+dp_gan_dp 2500/2755
+dp_gan_dp 2550/2755
+dp_gan_dp 2600/2755
+dp_gan_dp 2650/2755
+dp_gan_dp 2700/2755
+dp_gan_dp 2750/2755
+dp_gan_dp 2755/2755
+dp_gan_dp metrics={'count': 2755, 'accuracy': 0.030852994555353903, 'macro_f1': 0.023714018633060628, 'invalid_output_rate': 0.08566243194192377}

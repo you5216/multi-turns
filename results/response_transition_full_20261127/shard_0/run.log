@@ -1,0 +1,31 @@
+shard 0: 1378 dialogues, 4467 judgments
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<01:20,  4.91it/s]Loading weights:   7%|▋         | 27/398 [00:00<00:03, 104.98it/s]Loading weights:  15%|█▍        | 58/398 [00:00<00:01, 173.03it/s]Loading weights:  20%|██        | 80/398 [00:00<00:01, 186.92it/s]Loading weights:  28%|██▊       | 110/398 [00:00<00:01, 220.50it/s]Loading weights:  34%|███▎      | 134/398 [00:00<00:01, 224.44it/s]Loading weights:  40%|███▉      | 158/398 [00:00<00:01, 209.25it/s]Loading weights:  48%|████▊     | 190/398 [00:00<00:00, 232.38it/s]Loading weights:  54%|█████▍    | 214/398 [00:01<00:00, 225.78it/s]Loading weights:  62%|██████▏   | 245/398 [00:01<00:00, 237.21it/s]Loading weights:  68%|██████▊   | 270/398 [00:01<00:00, 233.00it/s]Loading weights:  75%|███████▌  | 300/398 [00:01<00:00, 237.43it/s]Loading weights:  83%|████████▎ | 330/398 [00:01<00:00, 252.95it/s]Loading weights:  89%|████████▉ | 356/398 [00:01<00:00, 235.93it/s]Loading weights:  97%|█████████▋| 386/398 [00:01<00:00, 253.01it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 221.35it/s]
+[transformers] The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+shard 0: 8/4467
+shard 0: 168/4467
+shard 0: 328/4467
+shard 0: 488/4467
+shard 0: 648/4467
+shard 0: 808/4467
+shard 0: 968/4467
+shard 0: 1128/4467
+shard 0: 1288/4467
+shard 0: 1448/4467
+shard 0: 1608/4467
+shard 0: 1768/4467
+shard 0: 1928/4467
+shard 0: 2088/4467
+shard 0: 2248/4467
+shard 0: 2408/4467
+shard 0: 2568/4467
+shard 0: 2728/4467
+shard 0: 2888/4467
+shard 0: 3048/4467
+shard 0: 3208/4467
+shard 0: 3368/4467
+shard 0: 3528/4467
+shard 0: 3688/4467
+shard 0: 3848/4467
+shard 0: 4008/4467
+shard 0: 4168/4467
+shard 0: 4328/4467

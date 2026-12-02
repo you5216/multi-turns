@@ -1,0 +1,2 @@
+{"condition": "dp_snd", "sample_id": "hit:3_conv:6", "expected": "terrified", "predicted": "nostalgic", "raw_output": "nostalgic", "simulation_rounds": 2}
+{"condition": "dp_snd", "sample_id": "hit:4_conv:9", "expected": "surprised", "predicted": "nostalgic", "raw_output": "nostalgic", "simulation_rounds": 2}

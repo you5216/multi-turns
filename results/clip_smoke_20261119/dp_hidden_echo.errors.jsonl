@@ -1,0 +1,9 @@
+{"condition": "dp_hidden_echo", "sample_id": "hit:3_conv:6", "expected": "terrified", "predicted": "surprised", "raw_output": "surprised", "simulation_rounds": 2}
+{"condition": "dp_hidden_echo", "sample_id": "hit:6_conv:12", "expected": "excited", "predicted": "trusting", "raw_output": "trusting", "simulation_rounds": 2}
+{"condition": "dp_hidden_echo", "sample_id": "hit:8_conv:17", "expected": "disgusted", "predicted": "jealous", "raw_output": "jealous", "simulation_rounds": 2}
+{"condition": "dp_hidden_echo", "sample_id": "hit:9_conv:18", "expected": "caring", "predicted": "angry", "raw_output": "angry", "simulation_rounds": 2}
+{"condition": "dp_hidden_echo", "sample_id": "hit:10_conv:20", "expected": "sentimental", "predicted": "nostalgic", "raw_output": "nostalgic", "simulation_rounds": 2}
+{"condition": "dp_hidden_echo", "sample_id": "hit:19_conv:38", "expected": "sad", "predicted": "angry", "raw_output": "angry", "simulation_rounds": 2}
+{"condition": "dp_hidden_echo", "sample_id": "hit:31_conv:62", "expected": "embarrassed", "predicted": "angry", "raw_output": "angry", "simulation_rounds": 2}
+{"condition": "dp_hidden_echo", "sample_id": "hit:34_conv:68", "expected": "afraid", "predicted": "angry", "raw_output": "angry", "simulation_rounds": 2}
+{"condition": "dp_hidden_echo", "sample_id": "hit:38_conv:77", "expected": "impressed", "predicted": "nostalgic", "raw_output": "nostalgic", "simulation_rounds": 2}

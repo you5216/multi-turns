@@ -1,0 +1,29 @@
+{
+  "samples": 102,
+  "transition_observations": 204,
+  "signal_definition": "One minus character-trigram cosine similarity between the same-turn DP and DP+HiddenEcho assistant replies",
+  "outcome_definition": "One minus character-trigram cosine similarity of next assistant reply from clean, on fixed user messages",
+  "low_signal": {
+    "count": 102,
+    "mean_signal": 0.8807840423760414,
+    "next_dp_divergence": 0.7208863235191809,
+    "next_echo_divergence": 0.796679128091532
+  },
+  "high_signal": {
+    "count": 102,
+    "mean_signal": 1.0,
+    "next_dp_divergence": 0.7672792617925501,
+    "next_echo_divergence": 0.8162133130151475
+  },
+  "high_minus_low_next_dp_divergence_ci": [
+    -0.011949939686221267,
+    0.10346241664480638
+  ],
+  "limitations": [
+    "Exploratory association, not a causal estimate or validated controller input.",
+    "The signal requires two same-turn candidate generations; its inference cost is doubled.",
+    "Character-trigram distance misses paraphrases and semantic equivalence.",
+    "The confidence interval resamples whole dialogues, preserving within-dialogue dependence.",
+    "The current HiddenEcho implementation receives clean embeddings and cannot establish private server-side inference."
+  ]
+}

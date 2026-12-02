@@ -1,0 +1,101 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<01:10,  5.61it/s]Loading weights:   8%|▊         | 31/398 [00:00<00:02, 136.12it/s]Loading weights:  15%|█▍        | 58/398 [00:00<00:01, 181.80it/s]Loading weights:  23%|██▎       | 92/398 [00:00<00:01, 236.37it/s]Loading weights:  31%|███       | 124/398 [00:00<00:01, 251.57it/s]Loading weights:  39%|███▉      | 157/398 [00:00<00:00, 249.54it/s]Loading weights:  48%|████▊     | 190/398 [00:00<00:00, 262.95it/s]Loading weights:  56%|█████▌    | 223/398 [00:00<00:00, 275.06it/s]Loading weights:  64%|██████▍   | 256/398 [00:01<00:00, 264.97it/s]Loading weights:  73%|███████▎  | 289/398 [00:01<00:00, 260.20it/s]Loading weights:  81%|████████  | 322/398 [00:01<00:00, 268.09it/s]Loading weights:  89%|████████▉ | 355/398 [00:01<00:00, 271.40it/s]Loading weights:  97%|█████████▋| 388/398 [00:01<00:00, 277.14it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 252.41it/s]
+1/100 completed=1 failed=0 mse=555
+2/100 completed=2 failed=0 mse=1110
+3/100 completed=3 failed=0 mse=1665
+4/100 completed=4 failed=0 mse=2220
+5/100 completed=5 failed=0 mse=2775
+6/100 completed=5 failed=1 mse=2775
+7/100 completed=6 failed=1 mse=3330
+8/100 completed=6 failed=2 mse=3330
+9/100 completed=7 failed=2 mse=3885
+10/100 completed=8 failed=2 mse=4440
+11/100 completed=9 failed=2 mse=4995
+12/100 completed=10 failed=2 mse=5550
+13/100 completed=11 failed=2 mse=6105
+14/100 completed=12 failed=2 mse=6660
+15/100 completed=13 failed=2 mse=7215
+16/100 completed=14 failed=2 mse=7770
+17/100 completed=15 failed=2 mse=8325
+18/100 completed=16 failed=2 mse=8880
+19/100 completed=17 failed=2 mse=9435
+20/100 completed=18 failed=2 mse=9990
+21/100 completed=19 failed=2 mse=10545
+22/100 completed=20 failed=2 mse=11100
+23/100 completed=21 failed=2 mse=11655
+24/100 completed=22 failed=2 mse=12210
+25/100 completed=23 failed=2 mse=12765
+26/100 completed=23 failed=3 mse=12765
+27/100 completed=24 failed=3 mse=13320
+28/100 completed=25 failed=3 mse=13875
+29/100 completed=26 failed=3 mse=14430
+30/100 completed=26 failed=4 mse=14430
+31/100 completed=27 failed=4 mse=14985
+32/100 completed=28 failed=4 mse=15540
+33/100 completed=29 failed=4 mse=16095
+34/100 completed=30 failed=4 mse=16650
+35/100 completed=31 failed=4 mse=17205
+36/100 completed=32 failed=4 mse=17760
+37/100 completed=33 failed=4 mse=18315
+38/100 completed=33 failed=5 mse=18315
+39/100 completed=34 failed=5 mse=18870
+40/100 completed=35 failed=5 mse=19425
+41/100 completed=36 failed=5 mse=19980
+42/100 completed=36 failed=6 mse=19980
+43/100 completed=37 failed=6 mse=20535
+44/100 completed=38 failed=6 mse=21090
+45/100 completed=39 failed=6 mse=21645
+46/100 completed=40 failed=6 mse=22200
+47/100 completed=41 failed=6 mse=22755
+48/100 completed=42 failed=6 mse=23310
+49/100 completed=43 failed=6 mse=23865
+50/100 completed=44 failed=6 mse=24420
+51/100 completed=45 failed=6 mse=24975
+52/100 completed=46 failed=6 mse=25530
+53/100 completed=47 failed=6 mse=26085
+54/100 completed=48 failed=6 mse=26640
+55/100 completed=49 failed=6 mse=27195
+56/100 completed=50 failed=6 mse=27750
+57/100 completed=51 failed=6 mse=28305
+58/100 completed=52 failed=6 mse=28860
+59/100 completed=53 failed=6 mse=29415
+60/100 completed=54 failed=6 mse=29970
+61/100 completed=55 failed=6 mse=30525
+62/100 completed=56 failed=6 mse=31080
+63/100 completed=57 failed=6 mse=31635
+64/100 completed=58 failed=6 mse=32190
+65/100 completed=59 failed=6 mse=32745
+66/100 completed=60 failed=6 mse=33300
+67/100 completed=61 failed=6 mse=33855
+68/100 completed=62 failed=6 mse=34410
+69/100 completed=63 failed=6 mse=34965
+70/100 completed=63 failed=7 mse=34965
+71/100 completed=64 failed=7 mse=35520
+72/100 completed=65 failed=7 mse=36075
+73/100 completed=66 failed=7 mse=36630
+74/100 completed=67 failed=7 mse=37185
+75/100 completed=68 failed=7 mse=37740
+76/100 completed=69 failed=7 mse=38295
+77/100 completed=70 failed=7 mse=38850
+78/100 completed=71 failed=7 mse=39405
+79/100 completed=72 failed=7 mse=39960
+80/100 completed=73 failed=7 mse=40515
+81/100 completed=74 failed=7 mse=41070
+82/100 completed=75 failed=7 mse=41625
+83/100 completed=76 failed=7 mse=42180
+84/100 completed=76 failed=8 mse=42180
+85/100 completed=77 failed=8 mse=42735
+86/100 completed=78 failed=8 mse=43290
+87/100 completed=79 failed=8 mse=43845
+88/100 completed=80 failed=8 mse=44400
+89/100 completed=81 failed=8 mse=44955
+90/100 completed=82 failed=8 mse=45510
+91/100 completed=83 failed=8 mse=46065
+92/100 completed=83 failed=9 mse=46065
+93/100 completed=84 failed=9 mse=46620
+94/100 completed=84 failed=10 mse=46620
+95/100 completed=85 failed=10 mse=47175
+96/100 completed=86 failed=10 mse=47730
+97/100 completed=86 failed=11 mse=47730
+98/100 completed=87 failed=11 mse=48285
+99/100 completed=88 failed=11 mse=48840
+100/100 completed=89 failed=11 mse=49395

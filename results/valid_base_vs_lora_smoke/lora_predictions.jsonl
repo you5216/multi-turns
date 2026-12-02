@@ -1,0 +1,8 @@
+{"sample_id": "hit:3_conv:6", "expected_label": "terrified", "raw_output": "terrified"}
+{"sample_id": "hit:4_conv:9", "expected_label": "surprised", "raw_output": "surprised"}
+{"sample_id": "hit:6_conv:12", "expected_label": "excited", "raw_output": "excited"}
+{"sample_id": "hit:8_conv:17", "expected_label": "disgusted", "raw_output": "disgusted"}
+{"sample_id": "hit:9_conv:18", "expected_label": "caring", "raw_output": "caring"}
+{"sample_id": "hit:10_conv:20", "expected_label": "sentimental", "raw_output": "nostalgic"}
+{"sample_id": "hit:19_conv:38", "expected_label": "sad", "raw_output": "sad"}
+{"sample_id": "hit:31_conv:62", "expected_label": "embarrassed", "raw_output": "angry"}

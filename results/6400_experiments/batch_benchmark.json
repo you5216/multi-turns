@@ -1,0 +1,111 @@
+{
+  "model": "/home/likunhao/likunhao52shared/llms/Qwen3-4B",
+  "dialogue_sample_id": "ED-0093",
+  "dialogue_rounds": 3,
+  "max_new_tokens": 160,
+  "results": [
+    {
+      "batch_size": 1,
+      "prompt_tokens_per_item": 613,
+      "padded_prompt_tokens": 613,
+      "max_new_tokens": 160,
+      "elapsed_seconds": 6.76,
+      "generated_tokens_per_second": 23.68,
+      "samples_per_second": 0.148,
+      "peak_allocated_gib_by_gpu": [
+        3.94,
+        3.98
+      ],
+      "status": "ok"
+    },
+    {
+      "batch_size": 2,
+      "prompt_tokens_per_item": 613,
+      "padded_prompt_tokens": 613,
+      "max_new_tokens": 160,
+      "elapsed_seconds": 6.69,
+      "generated_tokens_per_second": 47.85,
+      "samples_per_second": 0.299,
+      "peak_allocated_gib_by_gpu": [
+        4.13,
+        4.18
+      ],
+      "status": "ok"
+    },
+    {
+      "batch_size": 4,
+      "prompt_tokens_per_item": 613,
+      "padded_prompt_tokens": 613,
+      "max_new_tokens": 160,
+      "elapsed_seconds": 8.22,
+      "generated_tokens_per_second": 77.85,
+      "samples_per_second": 0.487,
+      "peak_allocated_gib_by_gpu": [
+        4.52,
+        4.57
+      ],
+      "status": "ok"
+    },
+    {
+      "batch_size": 8,
+      "prompt_tokens_per_item": 613,
+      "padded_prompt_tokens": 613,
+      "max_new_tokens": 160,
+      "elapsed_seconds": 13.01,
+      "generated_tokens_per_second": 98.37,
+      "samples_per_second": 0.615,
+      "peak_allocated_gib_by_gpu": [
+        5.29,
+        5.38
+      ],
+      "status": "ok"
+    },
+    {
+      "batch_size": 12,
+      "prompt_tokens_per_item": 613,
+      "padded_prompt_tokens": 613,
+      "max_new_tokens": 160,
+      "elapsed_seconds": 17.98,
+      "generated_tokens_per_second": 106.79,
+      "samples_per_second": 0.667,
+      "peak_allocated_gib_by_gpu": [
+        6.07,
+        6.18
+      ],
+      "status": "ok"
+    },
+    {
+      "batch_size": 16,
+      "prompt_tokens_per_item": 613,
+      "padded_prompt_tokens": 613,
+      "max_new_tokens": 160,
+      "elapsed_seconds": 22.73,
+      "generated_tokens_per_second": 112.62,
+      "samples_per_second": 0.704,
+      "peak_allocated_gib_by_gpu": [
+        6.85,
+        6.98
+      ],
+      "status": "ok"
+    },
+    {
+      "batch_size": 24,
+      "prompt_tokens_per_item": 613,
+      "padded_prompt_tokens": 613,
+      "max_new_tokens": 160,
+      "elapsed_seconds": 34.13,
+      "generated_tokens_per_second": 112.51,
+      "samples_per_second": 0.703,
+      "peak_allocated_gib_by_gpu": [
+        8.4,
+        8.58
+      ],
+      "status": "ok"
+    },
+    {
+      "batch_size": 32,
+      "status": "oom",
+      "error": "CUDA out of memory. Tried to allocate 368.00 MiB. GPU 0 has a total capacity of 10.57 GiB of which 148.69 MiB is free. Including non-PyTorch memory, this process has 10.40 GiB memory in use. Of the allocated memory 9.44 GiB is allocated by PyTorch, and 788.77 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{"sample_id": "hit:3_conv:6", "condition": "base", "protocol": "one_shot_full_source_dialogue", "simulation_rounds": 2, "expected_label": "terrified", "raw_output": "afraid"}
+{"sample_id": "hit:4_conv:9", "condition": "base", "protocol": "one_shot_full_source_dialogue", "simulation_rounds": 2, "expected_label": "surprised", "raw_output": "surprised"}
+{"sample_id": "hit:6_conv:12", "condition": "base", "protocol": "one_shot_full_source_dialogue", "simulation_rounds": 2, "expected_label": "excited", "raw_output": "excited"}
+{"sample_id": "hit:8_conv:17", "condition": "base", "protocol": "one_shot_full_source_dialogue", "simulation_rounds": 2, "expected_label": "disgusted", "raw_output": "ashamed"}

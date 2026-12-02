@@ -1,0 +1,11 @@
+COMMAND /home/likunhao/likunhao52shared/zhx_multi_turns/env/.venv/bin/python -m multi_turns.baseline.snd.train --model /home/likunhao/likunhao52shared/llms/Qwen3-4B --adapter /home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/model/checkpoint/checkpoint-epoch-02 --dp-eta 34000 --max-embedding-norm 0.974 --seed 20261123 --train-data /home/likunhao/likunhao52shared/zhx_multi_turns/dataset/EmpatheticDialogues_prepared/train/emp_train.json --output-dir /home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/model/checkpoint/baseline_smoke_20261124_snd --limit-train-samples 2 --log-every 1
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<00:50,  7.89it/s]Loading weights:   9%|▉         | 37/398 [00:00<00:01, 189.00it/s]Loading weights:  17%|█▋        | 69/398 [00:00<00:01, 224.62it/s]Loading weights:  26%|██▌       | 103/398 [00:00<00:01, 254.13it/s]Loading weights:  34%|███▍      | 135/398 [00:00<00:00, 275.49it/s]Loading weights:  42%|████▏     | 168/398 [00:00<00:00, 274.51it/s]Loading weights:  51%|█████     | 203/398 [00:00<00:00, 296.38it/s]Loading weights:  59%|█████▉    | 236/398 [00:00<00:00, 304.78it/s]Loading weights:  67%|██████▋   | 268/398 [00:00<00:00, 303.75it/s]Loading weights:  76%|███████▌  | 302/398 [00:01<00:00, 310.99it/s]Loading weights:  84%|████████▍ | 335/398 [00:01<00:00, 314.50it/s]Loading weights:  92%|█████████▏| 367/398 [00:01<00:00, 313.52it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 291.49it/s]
+{"epoch": 1, "prompts": 1, "mse": 0.0004567038849927485, "sample_id": "hit:0_conv:1"}
+{"epoch": 1, "prompts": 2, "mse": 0.00046305323485285044, "sample_id": "hit:0_conv:1"}
+{"epoch": 1, "prompts": 3, "mse": 0.0004536996129900217, "sample_id": "hit:0_conv:1"}
+{"epoch": 1, "prompts": 4, "mse": 0.00044796954171033576, "sample_id": "hit:0_conv:1"}
+{"epoch": 1, "prompts": 5, "mse": 0.0004538224544376135, "sample_id": "hit:1_conv:2"}
+{"epoch": 1, "prompts": 6, "mse": 0.0004541532398434356, "sample_id": "hit:1_conv:2"}
+{"epoch": 1, "prompts": 7, "mse": 0.0004539467710336404, "sample_id": "hit:1_conv:2"}
+{"epoch": 1, "prompts": 8, "mse": 0.0004534952277026605, "sample_id": "hit:1_conv:2"}
+{"epoch": 1, "prompts": 8, "mse": 0.0004534952277026605}

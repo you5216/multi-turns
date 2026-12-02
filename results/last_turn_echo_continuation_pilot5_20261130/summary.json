@@ -1,0 +1,25 @@
+{
+  "selected": 5,
+  "completed": 5,
+  "failed": 0,
+  "valid_by_arm": {
+    "A_first_dp": 5,
+    "B_first_dp_echo": 5,
+    "C_both_dp": 5,
+    "D_both_dp_echo": 5
+  },
+  "replay_completed": 5,
+  "replay_failed": 0,
+  "eta": 34000,
+  "clip_norm": 0.974,
+  "first_turn": "DP, no HiddenEcho; shared across all arms",
+  "last_turn": "second ordinary answer; no final classification",
+  "thinking_enabled": false,
+  "assistant_adapter": "/home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/model/checkpoint/checkpoint-epoch-02",
+  "user_simulator_adapter": false,
+  "hidden_echo": "/home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/model/checkpoint/hidden_echo_continuation_pilot100_v7_20261130/checkpoint-epoch-01",
+  "hidden_echo_training_objective": "conversation_continuation",
+  "diagnostic_incompatible_checkpoint": false,
+  "aligned_reference": "A_first_dp generated tokens on shared turn-two history",
+  "elapsed_seconds": 43.04
+}

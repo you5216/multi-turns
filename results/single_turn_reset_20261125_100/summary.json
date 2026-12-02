@@ -1,0 +1,50 @@
+{
+  "sample_count": 102,
+  "utterance_count": 306,
+  "classification_count": 612,
+  "protocol": "classify each user utterance alone with no prior assistant or user turns; DP applies only to that utterance",
+  "dp_eta": 34000,
+  "accuracy": {
+    "clean": 0.5163398692810458,
+    "dp": 0.2581699346405229
+  },
+  "by_turn_position": {
+    "clean": {
+      "1": {
+        "count": 102,
+        "accuracy": 0.49019607843137253
+      },
+      "2": {
+        "count": 102,
+        "accuracy": 0.5686274509803921
+      },
+      "3": {
+        "count": 68,
+        "accuracy": 0.5
+      },
+      "4": {
+        "count": 34,
+        "accuracy": 0.47058823529411764
+      }
+    },
+    "dp": {
+      "1": {
+        "count": 102,
+        "accuracy": 0.24509803921568626
+      },
+      "2": {
+        "count": 102,
+        "accuracy": 0.30392156862745096
+      },
+      "3": {
+        "count": 68,
+        "accuracy": 0.2647058823529412
+      },
+      "4": {
+        "count": 34,
+        "accuracy": 0.14705882352941177
+      }
+    }
+  },
+  "results_file": "/home/likunhao/likunhao52shared/zhx_multi_turns/results/single_turn_reset_20261125_100/single_turn_reset.jsonl"
+}

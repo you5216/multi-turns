@@ -1,0 +1,9 @@
+{
+  "samples": 2596,
+  "shard_size": 100,
+  "gpu": 0,
+  "data": "/home/likunhao/likunhao52shared/zhx_multi_turns/dataset/EmpatheticDialogues_prepared/valid/emp_valid.json",
+  "answer_tokens": 512,
+  "max_replay_tokens": 2200,
+  "seed": 20261129
+}

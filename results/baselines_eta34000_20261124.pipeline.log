@@ -1,0 +1,15 @@
+START snd_pretrain 2026-11-24T05:29:43.732013+00:00
+DONE snd_pretrain elapsed=11.1 min log=/home/likunhao/likunhao52shared/zhx_multi_turns/results/baselines_eta34000_20261124/snd_pretrain.log
+START snd_task 2026-11-24T05:40:51.272641+00:00
+DONE snd_task elapsed=81.7 min log=/home/likunhao/likunhao52shared/zhx_multi_turns/results/baselines_eta34000_20261124/snd_task.log
+START gan_dp_pretrain 2026-11-24T07:02:35.919828+00:00
+DONE gan_dp_pretrain elapsed=24.6 min log=/home/likunhao/likunhao52shared/zhx_multi_turns/results/baselines_eta34000_20261124/gan_dp_pretrain.log
+START gan_dp_task 2026-11-24T07:27:10.231231+00:00
+DONE gan_dp_task elapsed=81.5 min log=/home/likunhao/likunhao52shared/zhx_multi_turns/results/baselines_eta34000_20261124/gan_dp_task.log
+START dp_snd 2026-11-24T08:48:38.985211+00:00
+DONE dp_snd elapsed=255.9 min log=/home/likunhao/likunhao52shared/zhx_multi_turns/results/baselines_eta34000_20261124/dp_snd.log
+ACCURACY dp_snd: 0.6519
+START dp_gan_dp 2026-11-24T13:04:30.693909+00:00
+DONE dp_gan_dp elapsed=405.5 min log=/home/likunhao/likunhao52shared/zhx_multi_turns/results/baselines_eta34000_20261124/dp_gan_dp.log
+ACCURACY dp_gan_dp: 0.0309
+COMPLETE /home/likunhao/likunhao52shared/zhx_multi_turns/results/baselines_eta34000_20261124/accuracy.json

@@ -1,0 +1,12 @@
+DIAGNOSTIC: checkpoint objective 'causal label cross entropy on noisy multi-turn source dialogues' differs from 'conversation_continuation'; retain all invalid responses and do not interpret as a fair denoising efficacy test
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<01:02,  6.33it/s]Loading weights:   6%|▋         | 25/398 [00:00<00:03, 116.56it/s]Loading weights:  15%|█▍        | 58/398 [00:00<00:01, 173.14it/s]Loading weights:  23%|██▎       | 91/398 [00:00<00:01, 220.19it/s]Loading weights:  29%|██▉       | 115/398 [00:00<00:01, 224.83it/s]Loading weights:  37%|███▋      | 146/398 [00:00<00:01, 232.93it/s]Loading weights:  43%|████▎     | 170/398 [00:00<00:00, 234.24it/s]Loading weights:  51%|█████     | 201/398 [00:00<00:00, 248.37it/s]Loading weights:  57%|█████▋    | 227/398 [00:01<00:00, 250.85it/s]Loading weights:  64%|██████▍   | 256/398 [00:01<00:00, 244.33it/s]Loading weights:  73%|███████▎  | 289/398 [00:01<00:00, 252.27it/s]Loading weights:  79%|███████▉  | 315/398 [00:01<00:00, 245.14it/s]Loading weights:  86%|████████▋ | 344/398 [00:01<00:00, 250.55it/s]Loading weights:  93%|█████████▎| 370/398 [00:01<00:00, 244.94it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 232.19it/s]
+10/96 complete=10 failed=0 replay=9
+20/96 complete=20 failed=0 replay=19
+30/96 complete=30 failed=0 replay=29
+40/96 complete=40 failed=0 replay=39
+50/96 complete=50 failed=0 replay=49
+60/96 complete=60 failed=0 replay=59
+70/96 complete=70 failed=0 replay=69
+80/96 complete=80 failed=0 replay=79
+90/96 complete=89 failed=1 replay=88
+96/96 complete=95 failed=1 replay=94

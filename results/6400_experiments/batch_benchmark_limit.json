@@ -1,0 +1,13 @@
+{
+  "model": "/home/likunhao/likunhao52shared/llms/Qwen3-4B",
+  "dialogue_sample_id": "ED-0093",
+  "dialogue_rounds": 3,
+  "max_new_tokens": 160,
+  "results": [
+    {
+      "batch_size": 30,
+      "status": "oom",
+      "error": "CUDA out of memory. Tried to allocate 346.00 MiB. GPU 0 has a total capacity of 10.57 GiB of which 216.69 MiB is free. Including non-PyTorch memory, this process has 10.34 GiB memory in use. Of the allocated memory 9.16 GiB is allocated by PyTorch, and 1010.97 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)"
+    }
+  ]
+}

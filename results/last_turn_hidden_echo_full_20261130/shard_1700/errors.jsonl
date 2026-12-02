@@ -1,0 +1,2 @@
+{"sample_id": "hit:10694_conv:21389", "phase": "generation", "error": "invalid first-turn thinking/answer"}
+{"sample_id": "hit:6180_conv:12361", "phase": "replay", "error": "reference A lacks a complete thinking/answer"}

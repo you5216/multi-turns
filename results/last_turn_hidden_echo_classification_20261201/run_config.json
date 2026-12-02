@@ -1,0 +1,15 @@
+{
+  "selected_dataset_samples": 2596,
+  "source_completed_trajectories": 2585,
+  "shard_size": 100,
+  "gpus": [
+    0,
+    1
+  ],
+  "source_experiment": "/home/likunhao/likunhao52shared/zhx_multi_turns/results/last_turn_hidden_echo_full_20261130",
+  "classifier": "Qwen3-4B + checkpoint-epoch-02 LoRA; greedy decode",
+  "labels": 32,
+  "dp_replay": "reapply identical deterministic noise to first question in all arms; additionally to second question in C/D; do not perturb final classification instruction",
+  "hidden_echo": "preserve saved branch; no additional correction on final classifier call",
+  "accuracy": "strict exact-match; invalid outputs count as incorrect"
+}

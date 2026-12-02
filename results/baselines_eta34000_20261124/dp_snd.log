@@ -1,0 +1,62 @@
+COMMAND /home/likunhao/likunhao52shared/zhx_multi_turns/env/.venv/bin/python -m multi_turns.evaluation.run_privacy_experiments --model /home/likunhao/likunhao52shared/llms/Qwen3-4B --adapter /home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/model/checkpoint/checkpoint-epoch-02 --dp-eta 34000 --max-embedding-norm 0.974 --seed 20261123 --data /home/likunhao/likunhao52shared/zhx_multi_turns/dataset/EmpatheticDialogues_prepared/valid/emp_valid.json --output-dir /home/likunhao/likunhao52shared/zhx_multi_turns/results/baselines_eta34000_20261124/dp_snd --hidden-echo /home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/model/checkpoint/hidden_echo_eta34000_20261123/checkpoint-epoch-01 --conditions dp_snd --simulator-no-lora --log-every 50 --snd /home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/model/checkpoint/baselines_eta34000_20261124_snd_task/checkpoint-epoch-01
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<00:57,  6.93it/s]Loading weights:   7%|▋         | 28/398 [00:00<00:02, 133.74it/s]Loading weights:  15%|█▍        | 58/398 [00:00<00:01, 196.24it/s]Loading weights:  23%|██▎       | 93/398 [00:00<00:01, 243.40it/s]Loading weights:  31%|███▏      | 125/398 [00:00<00:01, 252.63it/s]Loading weights:  40%|███▉      | 159/398 [00:00<00:00, 276.72it/s]Loading weights:  48%|████▊     | 191/398 [00:00<00:00, 271.10it/s]Loading weights:  56%|█████▋    | 224/398 [00:00<00:00, 283.33it/s]Loading weights:  65%|██████▍   | 257/398 [00:01<00:00, 293.78it/s]Loading weights:  73%|███████▎  | 289/398 [00:01<00:00, 278.95it/s]Loading weights:  81%|████████  | 323/398 [00:01<00:00, 289.60it/s]Loading weights:  89%|████████▊ | 353/398 [00:01<00:00, 289.57it/s]Loading weights:  96%|█████████▌| 383/398 [00:01<00:00, 271.96it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 261.72it/s]
+Samples=2755 labels=32
+Devices=cuda:0 (NVIDIA GeForce RTX 2080 Ti), cuda:1 (NVIDIA GeForce RTX 2080 Ti) LoRA=/home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/model/checkpoint/checkpoint-epoch-02 baselines={'dp_hidden_echo': PosixPath('/home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/model/checkpoint/hidden_echo_eta34000_20261123/checkpoint-epoch-01'), 'dp_snd': PosixPath('/home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/model/checkpoint/baselines_eta34000_20261124_snd_task/checkpoint-epoch-01'), 'dp_gan_dp': None}
+[transformers] The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+dp_snd 50/2755
+dp_snd 100/2755
+dp_snd 150/2755
+dp_snd 200/2755
+dp_snd 250/2755
+dp_snd 300/2755
+dp_snd 350/2755
+dp_snd 400/2755
+dp_snd 450/2755
+dp_snd 500/2755
+dp_snd 550/2755
+dp_snd 600/2755
+dp_snd 650/2755
+dp_snd 700/2755
+dp_snd 750/2755
+dp_snd 800/2755
+dp_snd 850/2755
+dp_snd 900/2755
+dp_snd 950/2755
+dp_snd 1000/2755
+dp_snd 1050/2755
+dp_snd 1100/2755
+dp_snd 1150/2755
+dp_snd 1200/2755
+dp_snd 1250/2755
+dp_snd 1300/2755
+dp_snd 1350/2755
+dp_snd 1400/2755
+dp_snd 1450/2755
+dp_snd 1500/2755
+dp_snd 1550/2755
+dp_snd 1600/2755
+dp_snd 1650/2755
+dp_snd 1700/2755
+dp_snd 1750/2755
+dp_snd 1800/2755
+dp_snd 1850/2755
+dp_snd 1900/2755
+dp_snd 1950/2755
+dp_snd 2000/2755
+dp_snd 2050/2755
+dp_snd 2100/2755
+dp_snd 2150/2755
+dp_snd 2200/2755
+dp_snd 2250/2755
+dp_snd 2300/2755
+dp_snd 2350/2755
+dp_snd 2400/2755
+dp_snd 2450/2755
+dp_snd 2500/2755
+dp_snd 2550/2755
+dp_snd 2600/2755
+dp_snd 2650/2755
+dp_snd 2700/2755
+dp_snd 2750/2755
+dp_snd 2755/2755
+dp_snd metrics={'count': 2755, 'accuracy': 0.6519056261343013, 'macro_f1': 0.6413694300615281, 'invalid_output_rate': 0.004355716878402904}

@@ -1,0 +1,31 @@
+{
+  "model": "/home/likunhao/likunhao52shared/llms/Qwen3-4B",
+  "judge_adapter": null,
+  "prompt_file": "/home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/evaluation/next_question_judge_prompt.md",
+  "data": "/home/likunhao/likunhao52shared/zhx_multi_turns/dataset/EmpatheticDialogues_prepared/valid/emp_valid.json",
+  "trajectories": "/home/likunhao/likunhao52shared/zhx_multi_turns/results/clean_dp_eta34000_hidden_echo_full_20261123",
+  "sample_ids": [
+    "hit:10001_conv:20003"
+  ],
+  "max_transitions": 1,
+  "seed": 20261127,
+  "shard_index": 0,
+  "num_shards": 1,
+  "summary": {
+    "clean": {
+      "count": 1,
+      "valid": 1,
+      "mean_score_descriptive_only": 5.0
+    },
+    "dp": {
+      "count": 1,
+      "valid": 1,
+      "mean_score_descriptive_only": 3.0
+    },
+    "dp_hidden_echo": {
+      "count": 1,
+      "valid": 1,
+      "mean_score_descriptive_only": 4.0
+    }
+  }
+}

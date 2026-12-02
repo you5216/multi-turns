@@ -1,0 +1,1 @@
+{"condition": "dp_gan_dp", "sample_id": "hit:3_conv:6", "expected": "terrified", "predicted": "afraid", "raw_output": "afraid", "simulation_rounds": 2}

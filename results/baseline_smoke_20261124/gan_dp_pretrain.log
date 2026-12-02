@@ -1,0 +1,20 @@
+COMMAND /home/likunhao/likunhao52shared/zhx_multi_turns/env/.venv/bin/python -m multi_turns.baseline.gan_dp.train --model /home/likunhao/likunhao52shared/llms/Qwen3-4B --adapter /home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/model/checkpoint/checkpoint-epoch-02 --dp-eta 34000 --max-embedding-norm 0.974 --seed 20261123 --train-data /home/likunhao/likunhao52shared/zhx_multi_turns/dataset/EmpatheticDialogues_prepared/train/emp_train.json --output-dir /home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/model/checkpoint/baseline_smoke_20261124_gan_dp --limit-train-samples 2 --log-every 1
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<00:49,  8.08it/s]Loading weights:   9%|▉         | 36/398 [00:00<00:02, 176.82it/s]Loading weights:  17%|█▋        | 69/398 [00:00<00:01, 229.21it/s]Loading weights:  26%|██▌       | 102/398 [00:00<00:01, 231.07it/s]Loading weights:  34%|███▍      | 135/398 [00:00<00:01, 251.14it/s]Loading weights:  42%|████▏     | 168/398 [00:00<00:00, 262.70it/s]Loading weights:  51%|█████     | 201/398 [00:00<00:00, 276.15it/s]Loading weights:  59%|█████▉    | 234/398 [00:00<00:00, 273.91it/s]Loading weights:  66%|██████▌   | 262/398 [00:01<00:00, 274.73it/s]Loading weights:  73%|███████▎  | 290/398 [00:01<00:00, 255.05it/s]Loading weights:  81%|████████  | 323/398 [00:01<00:00, 273.14it/s]Loading weights:  89%|████████▉ | 355/398 [00:01<00:00, 276.01it/s]Loading weights: 100%|██████████| 398/398 [00:01<00:00, 265.88it/s]
+{"epoch": 1, "phase": "pretrain", "prompts": 1, "generator_loss": 0.0004567038849927485, "sample_id": "hit:0_conv:1"}
+{"epoch": 1, "phase": "pretrain", "prompts": 2, "generator_loss": 0.0005527516768779606, "sample_id": "hit:0_conv:1"}
+{"epoch": 1, "phase": "pretrain", "prompts": 3, "generator_loss": 0.0005148603910735498, "sample_id": "hit:0_conv:1"}
+{"epoch": 1, "phase": "pretrain", "prompts": 4, "generator_loss": 0.0004979996228939854, "sample_id": "hit:0_conv:1"}
+{"epoch": 1, "phase": "pretrain", "prompts": 5, "generator_loss": 0.0004940937564242631, "sample_id": "hit:1_conv:2"}
+{"epoch": 1, "phase": "pretrain", "prompts": 6, "generator_loss": 0.0004898680150896931, "sample_id": "hit:1_conv:2"}
+{"epoch": 1, "phase": "pretrain", "prompts": 7, "generator_loss": 0.0004858657152258924, "sample_id": "hit:1_conv:2"}
+{"epoch": 1, "phase": "pretrain", "prompts": 8, "generator_loss": 0.0004818396810151171, "sample_id": "hit:1_conv:2"}
+{"epoch": 1, "phase": "pretrain", "prompts": 8, "generator_loss": 0.0004818396810151171, "discriminator_loss": null}
+{"epoch": 2, "phase": "gan", "prompts": 1, "generator_loss": 0.7146219611167908, "sample_id": "hit:0_conv:1"}
+{"epoch": 2, "phase": "gan", "prompts": 2, "generator_loss": 0.7092106342315674, "sample_id": "hit:0_conv:1"}
+{"epoch": 2, "phase": "gan", "prompts": 3, "generator_loss": 0.7013638814290365, "sample_id": "hit:0_conv:1"}
+{"epoch": 2, "phase": "gan", "prompts": 4, "generator_loss": 0.6901580095291138, "sample_id": "hit:0_conv:1"}
+{"epoch": 2, "phase": "gan", "prompts": 5, "generator_loss": 0.6768755674362182, "sample_id": "hit:1_conv:2"}
+{"epoch": 2, "phase": "gan", "prompts": 6, "generator_loss": 0.659624050060908, "sample_id": "hit:1_conv:2"}
+{"epoch": 2, "phase": "gan", "prompts": 7, "generator_loss": 0.6394557101385934, "sample_id": "hit:1_conv:2"}
+{"epoch": 2, "phase": "gan", "prompts": 8, "generator_loss": 0.6187535896897316, "sample_id": "hit:1_conv:2"}
+{"epoch": 2, "phase": "gan", "prompts": 8, "generator_loss": 0.6187535896897316, "discriminator_loss": 0.7613946497440338}

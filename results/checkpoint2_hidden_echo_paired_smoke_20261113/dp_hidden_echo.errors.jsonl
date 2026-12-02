@@ -1,0 +1,1 @@
+{"condition": "dp_hidden_echo", "sample_id": "hit:3_conv:6", "expected": "terrified", "predicted": "invalid", "raw_output": "sentimentsentimentsentimentsentimentsentimentsentimentssentimentssentimentssentimentssentimentssentimentssentimentssentimentssentimentssentimentssentiments", "simulation_rounds": 2}

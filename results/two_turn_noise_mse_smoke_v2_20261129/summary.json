@@ -1,0 +1,12 @@
+{
+  "selected": 1,
+  "completed": 1,
+  "failed": 0,
+  "thinking_valid": 4,
+  "thinking_total": 4,
+  "mse_rows": 444,
+  "eta": 34000,
+  "clip_norm": 0.974,
+  "model": "/home/likunhao/likunhao52shared/llms/Qwen3-4B",
+  "adapter": "/home/likunhao/likunhao52shared/zhx_multi_turns/src/multi_turns/model/checkpoint/checkpoint-epoch-02"
+}

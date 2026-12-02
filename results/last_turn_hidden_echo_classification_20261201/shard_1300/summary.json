@@ -1,0 +1,22 @@
+{
+  "selected": 100,
+  "source_missing": 0,
+  "completed": 100,
+  "failed": 0,
+  "correct": {
+    "A_first_dp": 59,
+    "B_first_dp_echo": 61,
+    "C_both_dp": 27,
+    "D_both_dp_echo": 44
+  },
+  "valid_exact_label": {
+    "A_first_dp": 100,
+    "B_first_dp_echo": 100,
+    "C_both_dp": 100,
+    "D_both_dp_echo": 100
+  },
+  "protocol": "append dataset's fixed 32-label classifier to each saved branch; greedy decode; replay DP on prior dialogue questions with same per-utterance keys; classification prompt is clean; no additional HiddenEcho call",
+  "hidden_echo_scope": "the existing B/D branch's second ordinary answer only",
+  "source_shard": "/home/likunhao/likunhao52shared/zhx_multi_turns/results/last_turn_hidden_echo_full_20261130/shard_1300/trajectories.jsonl",
+  "elapsed_seconds": 138.69
+}

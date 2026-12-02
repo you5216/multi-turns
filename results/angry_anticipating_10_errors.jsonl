@@ -1,0 +1,3 @@
+{"condition": "clean", "sample_id": "ED-0345", "expected": "angry", "predicted": "annoyed", "raw_output": "annoyed", "simulation_rounds": 2}
+{"condition": "clean", "sample_id": "ED-0696", "expected": "anticipating", "predicted": "anxious", "raw_output": "anxious", "simulation_rounds": 2}
+{"condition": "clean", "sample_id": "ED-0721", "expected": "anticipating", "predicted": "anxious", "raw_output": "anxious", "simulation_rounds": 2}
